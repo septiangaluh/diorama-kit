@@ -1,0 +1,21 @@
+# hasil render, suara, cache
+out/
+stills/
+examples/*/engine/
+examples/*/voices/
+examples/*/voices_el/
+*.mp3
+*.mp4
+*.wav
+*.f32
+*.pyc
+__pycache__/
+node_modules/
+.cache/
+Thumbs.db
+.venv/
+.env
+*.bak
+*.bak2
+.setup-done
+*.log
