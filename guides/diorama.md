@@ -90,3 +90,6 @@ Modul `engine\theme.js`: `getTheme('bongkar'|'ref')`, dipilih lewat `?theme=ref`
 
 ## Judul hook (komponen tema 'bongkar', dipakai ulang semua topik)
 `TH.hookTitle(hx, Hk, t)`: bawaan style 'B' (poster), opsi style 'A' (stiker berlapis: kartu krem miring + stempel "?"). Hk (B) = `{ kicker:'KENAPA', title:['KAWAH','PUTIH'], ribbon:'bisa berubah warna?', times:[t_baris1,t_baris2,t_pita], cx=470, cy=864, maxW=840, tOut, outDur=.45, scrim=.42 }`. Aturan pemecahan: kicker = kata tanya/pembuka (Kenapa/Apa/Bagaimana/Berapa), judul besar = subjek utama 1-2 kata kapital (maksimal 2 baris, otomatis menyusut), pita mint = sisa kalimat (menyusut bila melebar). Judul hook memakai gaya judul, tidak boleh sama dengan gaya caption; stabilo kuning khusus caption. Tidak ada blur latar (HUD 2D tidak bisa mem-blur adegan 3D), hanya scrim. Contoh: ep002 `video.js` konstanta HOOK.
+
+## Grading warna di pos-proses (G9, contoh jendela-pesawat)
+- `post.js` tilt shader punya uniform `sat` (1 = warna asli, 0 = hitam putih) dan `grade` + `gradeK` (warna pengali, 0 = mati). Bawaan tidak mengubah hasil lama. Pakai untuk adegan sejarah (hitam putih/sepia) atau peringatan (merah tipis): `post.tilt.sat.value = 0; post.tilt.grade.value.set('#c8a070'); post.tilt.gradeK.value = .5`.
