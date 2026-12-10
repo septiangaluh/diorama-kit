@@ -50,7 +50,7 @@ const bongkar = {
   },
   // cincin kaca pembesar kiri atas (angka zoom di dalamnya) + jejak titik bertingkat. Z: { zoom, trail, idx }
   zoom(x, Z, t) {
-    const X = 54, Y = 272, R = 70, a = eo(t / .3), v = Z.zoom, n = Math.floor(v), fr = v - n; x.save(); x.globalAlpha = a;
+    const X = Z.x ?? 54, Y = Z.y ?? 272, R = 70, a = eo(t / .3), v = Z.zoom, n = Math.floor(v), fr = v - n; x.save(); x.globalAlpha = a;
     x.shadowColor = 'rgba(20,25,40,.35)'; x.shadowBlur = 14; x.shadowOffsetY = 5;
     x.lineCap = 'round'; x.beginPath(); x.moveTo(X + R + R * .7, Y + R * .7); x.lineTo(X + R + R * 1.18, Y + R * 1.18); x.lineWidth = 20; x.strokeStyle = PAL.ink; x.stroke();
     x.beginPath(); x.arc(X + R, Y, R, 0, 7); x.fillStyle = PAL.paper; x.fill(); x.shadowColor = 'transparent'; x.lineWidth = 7; x.strokeStyle = PAL.ink; x.stroke();
@@ -65,9 +65,10 @@ const bongkar = {
     x.restore();
   },
   // caption besar: putih tebal, tepi tinta, kata kunci distabilo kuning miring (teks tinta). words: [{ w, t, key }]
-  caption(x, words, t, { y = 1500, cx = 500, maxW = 860 } = {}) {
+  caption(x, words, t, { y = 1500, cx = 500, maxW = 860, yc = null } = {}) {
     x.save(); x.font = '900 68px ' + SANS; sp(x, 0); x.textBaseline = 'alphabetic'; x.lineJoin = 'round'; const sw = x.measureText(' ').width + 16, W = words.map(q => x.measureText(q.w).width);
     const lines = [[]]; let cur = 0; words.forEach((q, i) => { if ((q.nl || cur + W[i] > maxW) && lines[lines.length - 1].length) { lines.push([]); cur = 0; } lines[lines.length - 1].push(i); cur += W[i] + sw; });
+    if (yc != null) y = yc + 23 - (lines.length - 1) * 43;   // yc: pusat vertikal blok caption (1 atau 2 baris tetap di pita yang sama)
     lines.forEach((ln, li) => { const tw = ln.reduce((s, i) => s + W[i] + sw, -sw); let px = cx - tw / 2; const by = y + li * 86;
       ln.forEach(i => { const q = words[i], al = cl((t - (q.t ?? i * .25)) / .15); x.globalAlpha = al;
         if (q.key) { const k = cl((t - (q.t ?? i * .25)) / .25), hw = (W[i] + 22) * eo(k), sk = 16; x.fillStyle = PAL.mark; x.beginPath(); x.moveTo(px - 11 + sk, by - 62); x.lineTo(px - 11 + sk + hw, by - 62); x.lineTo(px - 11 + hw, by + 16); x.lineTo(px - 11, by + 16); x.closePath(); x.fill();
@@ -125,6 +126,12 @@ const bongkar = {
     x.font = '900 ' + Math.round(R * .28) + 'px ' + SANS; x.fillStyle = PAL.ink; x.fillText(F.small || '', 0, R * .12 + R * .31); x.font = '700 ' + Math.round(R * .15) + 'px ' + SANS; x.fillStyle = PAL.paper; x.fillText(F.sub || '', 0, R * .12 + R * .5); x.restore();
     if (F.src) bongkar.cite(x, F.src, { cx: F.srcX ?? cx, y: F.srcY ?? cy + R + 70, a: a * cl((t - .3) / .25) });
   },
+  // lencana tahap (stage pill): pil tinta + titik oranye + teks kapital, masuk dengan pop. P: { text, cx=470, cy=300, t0 }
+  pill(x, P, t) { const a = cl(t / .2), k = eob(t / .35), cx = P.cx ?? 470, cy = P.cy ?? 300; if (a <= 0) return; x.save(); x.globalAlpha *= a; x.font = '800 30px ' + SANS; sp(x, 3); const tw = x.measureText(P.text).width, w = tw + 92, h = 60;
+    x.translate(cx, cy); x.scale(.85 + .15 * k, .85 + .15 * k); x.shadowColor = 'rgba(20,25,40,.35)'; x.shadowBlur = 14; x.shadowOffsetY = 5; x.beginPath(); x.roundRect(-w / 2, -h / 2, w, h, h / 2); x.fillStyle = PAL.ink; x.fill(); x.shadowColor = 'transparent'; x.lineWidth = 3; x.strokeStyle = PAL.paper; x.stroke();
+    x.beginPath(); x.arc(-w / 2 + 34, 0, 10 + 2 * Math.sin(t * 6), 0, 7); x.fillStyle = PAL.orange; x.fill(); x.fillStyle = PAL.paper; x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(P.text, -w / 2 + 58, 2); sp(x, 0); x.restore(); },
+  // watermark akun: teks tebal kecil, opacity rendah, bayangan tipis; posisi dihitung film (ikut titik fokus kamera)
+  watermark(x, text, X, Y, { a = .35, size = 24 } = {}) { x.save(); x.globalAlpha = a; x.font = '800 ' + size + 'px ' + SANS; x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 4; x.shadowOffsetY = 1.5; x.fillStyle = '#fff'; x.fillText(text, X, Y); x.restore(); },
   // sumber: pil kertas kecil
   cite(x, text, { cx = 540, y = 1800, a = 1 } = {}) { x.save(); x.globalAlpha = a; x.font = '600 26px ' + SANS; sp(x, 0); const w = x.measureText(text).width + 44, X = cx - w / 2; x.shadowColor = 'rgba(20,25,40,.3)'; x.shadowBlur = 10; x.shadowOffsetY = 4; x.beginPath(); x.roundRect(X, y - 34, w, 52, 26); x.fillStyle = PAL.paper; x.fill(); x.shadowColor = 'transparent'; x.lineWidth = 2.5; x.strokeStyle = PAL.ink; x.stroke(); x.fillStyle = PAL.ink; x.textAlign = 'center'; x.fillText(text, cx, y + 2); x.restore(); },
 };
