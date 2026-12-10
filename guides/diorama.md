@@ -90,3 +90,11 @@ Modul `engine\theme.js`: `getTheme('bongkar'|'ref')`, dipilih lewat `?theme=ref`
 
 ## Judul hook (komponen tema 'bongkar', dipakai ulang semua topik)
 `TH.hookTitle(hx, Hk, t)`: bawaan style 'B' (poster), opsi style 'A' (stiker berlapis: kartu krem miring + stempel "?"). Hk (B) = `{ kicker:'KENAPA', title:['KAWAH','PUTIH'], ribbon:'bisa berubah warna?', times:[t_baris1,t_baris2,t_pita], cx=470, cy=864, maxW=840, tOut, outDur=.45, scrim=.42 }`. Aturan pemecahan: kicker = kata tanya/pembuka (Kenapa/Apa/Bagaimana/Berapa), judul besar = subjek utama 1-2 kata kapital (maksimal 2 baris, otomatis menyusut), pita mint = sisa kalimat (menyusut bila melebar). Judul hook memakai gaya judul, tidak boleh sama dengan gaya caption; stabilo kuning khusus caption. Tidak ada blur latar (HUD 2D tidak bisa mem-blur adegan 3D), hanya scrim. Contoh: ep002 `video.js` konstanta HOOK.
+
+## Tambahan ep sekolah-finlandia (tema bongkar, umum)
+- `TH.zoom` menerima `Z.x`/`Z.y` (posisi cincin; mis. `y:330` supaya Y 0-220 bersih).
+- `TH.caption` opsi `yc`: pusat vertikal blok caption (1 atau 2 baris tetap di pita Y 1360-1510).
+- `TH.pill(x, {text, cx, cy}, t)`: lencana tahap (pil tinta + titik oranye) di Y 260-340.
+- `TH.watermark(x, text, X, Y, {a, size})`: watermark; posisi dihitung film dari proyeksi titik fokus kamera.
+- Jebakan: jejak lokasi kiri atas bertabrakan dengan stiker/stempel lebar di Y 400-700; kosongkan `trail` saat kartu besar tampil.
+- Cutaway bangunan: dinding DoubleSide + bidang krem di penampang (`schoolCap`), lampu ruang menyala saat potong.
