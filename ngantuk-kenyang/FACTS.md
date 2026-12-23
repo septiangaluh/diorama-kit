@@ -10,3 +10,6 @@ Sumber dibaca lewat ringkasan hasil pencarian, halaman penuhnya belum dibuka. Ti
 | Namanya postprandial somnolence | Istilahnya benar. Penyebab pastinya belum jelas | https://en.wikipedia.org/wiki/Postprandial_somnolence |
 
 Penjelasan lain yang sedang diteliti: orexin (zat pemicu waspada) terhambat setelah makan.
+
+## Status di VO v2 (naskah_v2.txt)
+Klaim "suplai energi ke otak berkurang drastis", "dalam jumlah besar", dan "drastis" pada gula darah sudah tidak dipakai. "Sinyal waspada di otak ikut mereda" merujuk ke orexin; ini hipotesis yang masih diteliti.

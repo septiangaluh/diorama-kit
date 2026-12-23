@@ -1,18 +1,18 @@
-# TREATMENT: ngantuk setelah kenyang (rancangan, menunggu OK)
-VO asli 50,05 s, satu trek utuh. Waktu kata: words.json (Whisper medium).
+# TREATMENT: ngantuk setelah kenyang (frame contoh, menunggu ACC)
+VO v2 48,57 s, satu trek utuh. Waktu kata: words.json (Whisper medium).
 
 Papan: meja makan rumah makan (roomBoard, strata kue). Subjek: piring nasi padang jumbo, lalu manekin tubuh cutaway.
 Bagian: otak, pembuluh darah, lambung, usus.
 
 | Adegan | Waktu (s) | Visual | Musik | SFX |
 |---|---|---|---|---|
-| s01 hook | 0,0-7,5 | piring jumbo, lauk jatuh satu per satu, uap, judul hook | keys + hat ringan | pop, whoosh |
-| s02 sains | 7,5-13,6 | kamera naik ke tokoh, kelopak mata turun, badan terbuka | bass masuk, riser | whoosh, klik |
-| s03 gula darah | 13,6-19,4 | butir gula masuk pembuluh, grafik naik tanpa angka | kick masuk | pop, desis |
-| s04 hormon | 19,4-26,8 | zoom otak, partikel serotonin lalu melatonin | pad hangat, bell | pop, shimmer |
-| s05 pencernaan | 26,8-34,7 | aliran mengalir ke lambung dan usus, organ bekerja | penuh, bass rapat | denyut, whoosh |
-| s06 istilah | 34,7-39,8 | label POSTPRANDIAL SOMNOLENCE, tubuh utuh | breakdown pad + bell2 | stempel |
-| s07 wajar | 39,8-43,6 | tubuh menutup, tokoh bersandar mengantuk | groove kembali | whoosh |
-| s08 ajakan | 43,6-50,05 | kamera kembali ke piring, lauk memantul, loop ke frame awal | outro + final | pop |
+| s01 hook | 0,0-7,4 | papan 1x, lauk jatuh satu per satu, uap, judul hook | keys + hat ringan | pop, whoosh |
+| s02 sains | 7,4-13,7 | zoom ke tokoh, kelopak mata turun, badan terbuka | bass masuk, riser | whoosh, klik |
+| s03 gula darah | 13,7-18,9 | butir gula masuk aliran darah, grafik naik tanpa angka | kick masuk | pop, desis |
+| s04 hormon | 18,9-26,0 | zoom otak, serotonin lalu melatonin | pad hangat, bell | pop, shimmer |
+| s05 pencernaan | 26,0-32,5 | aliran darah ke lambung dan usus naik, sinyal waspada otak meredup | penuh, bass rapat | denyut, whoosh |
+| s06 istilah | 32,5-37,8 | label POSTPRANDIAL SOMNOLENCE, tubuh utuh | breakdown pad + bell2 | stempel |
+| s07 wajar | 37,8-41,8 | tubuh menutup, tokoh mengantuk di meja | groove kembali | whoosh |
+| s08 ajakan | 41,8-48,57 | kamera kembali ke piring, lauk memantul, loop ke frame awal | outro + final | pop |
 
-Musik: kategori tubuh + makanan, hangat santai, 96 BPM, 80 ketuk = 50,0 s, mayor-7. Alasan: ritme pas dengan VO, rentang kategori tubuh 92-100.
+Musik: kategori tubuh + makanan, hangat santai, 100 BPM, 81 ketuk = 48,6 s, mayor-7. Dipilih karena pas dengan durasi VO v2 dan masih di rentang kategori tubuh 92-100.
