@@ -15,7 +15,7 @@ Itu memasang semua alat (git, node, ffmpeg, venv Python, lemo-opuscar, Chromium,
 Catatan penulisan path di panduan: `{KIT}` = folder kit ini, `{LEMO}` = folder lemo-opuscar, `{PROJ}` = `~/Videos/video-style`, `{PY}` = Python venv kit (`.venv`). Di skill terpasang, token itu sudah diisi otomatis.
 
 Perintah harian: `python tools/dk.py doctor | new | sync | check | still | compare | vo | install-skill | setup`.
-Contoh jadi: `examples/ikan-mas`, `examples/hp-panas`, `examples/kawah-putih` (video penuh dengan cutaway, judul hook, angkot).
+Contoh jadi: `examples/ikan-mas`, `examples/hp-panas`, `examples/kawah-putih` (video penuh dengan cutaway, judul hook, angkot), `examples/baader-meinhof` (orang semi-realistis, sneaker, kepala berlapis).
 
 ## Tema, musik, dan skill
 - `engine/theme.js`: tema tampilan 'bongkar' (bawaan) dan 'ref' (pembanding).

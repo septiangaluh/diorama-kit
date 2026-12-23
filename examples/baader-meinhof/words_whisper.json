@@ -1,0 +1,822 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.14,
+  "text": "Pernah gak sih, baru beli sepatu baru, tapi sepanjang jalan berasa semua orang pakai sepatu yang seragam?",
+  "words": [
+   {
+    "w": "Pernah",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": "gak",
+    "s": 0.62,
+    "e": 0.84
+   },
+   {
+    "w": "sih,",
+    "s": 0.84,
+    "e": 1.08
+   },
+   {
+    "w": "baru",
+    "s": 1.22,
+    "e": 1.42
+   },
+   {
+    "w": "beli",
+    "s": 1.42,
+    "e": 1.64
+   },
+   {
+    "w": "sepatu",
+    "s": 1.64,
+    "e": 1.96
+   },
+   {
+    "w": "baru,",
+    "s": 1.96,
+    "e": 2.32
+   },
+   {
+    "w": "tapi",
+    "s": 2.56,
+    "e": 2.76
+   },
+   {
+    "w": "sepanjang",
+    "s": 2.76,
+    "e": 3.16
+   },
+   {
+    "w": "jalan",
+    "s": 3.16,
+    "e": 3.5
+   },
+   {
+    "w": "berasa",
+    "s": 3.5,
+    "e": 3.86
+   },
+   {
+    "w": "semua",
+    "s": 3.86,
+    "e": 4.18
+   },
+   {
+    "w": "orang",
+    "s": 4.18,
+    "e": 4.5
+   },
+   {
+    "w": "pakai",
+    "s": 4.5,
+    "e": 4.72
+   },
+   {
+    "w": "sepatu",
+    "s": 4.72,
+    "e": 5.06
+   },
+   {
+    "w": "yang",
+    "s": 5.06,
+    "e": 5.22
+   },
+   {
+    "w": "seragam?",
+    "s": 5.22,
+    "e": 6.14
+   }
+  ]
+ },
+ {
+  "start": 6.26,
+  "end": 10.64,
+  "text": "Tenang, kamu gak sendirian, dan dunia ini gak lagi nge-copy paste gaya kamu.",
+  "words": [
+   {
+    "w": "Tenang,",
+    "s": 6.26,
+    "e": 6.82
+   },
+   {
+    "w": "kamu",
+    "s": 6.9,
+    "e": 7.12
+   },
+   {
+    "w": "gak",
+    "s": 7.12,
+    "e": 7.28
+   },
+   {
+    "w": "sendirian,",
+    "s": 7.28,
+    "e": 7.98
+   },
+   {
+    "w": "dan",
+    "s": 8.28,
+    "e": 8.4
+   },
+   {
+    "w": "dunia",
+    "s": 8.4,
+    "e": 8.76
+   },
+   {
+    "w": "ini",
+    "s": 8.76,
+    "e": 8.96
+   },
+   {
+    "w": "gak",
+    "s": 8.96,
+    "e": 9.18
+   },
+   {
+    "w": "lagi",
+    "s": 9.18,
+    "e": 9.44
+   },
+   {
+    "w": "nge",
+    "s": 9.44,
+    "e": 9.62
+   },
+   {
+    "w": "-copy",
+    "s": 9.62,
+    "e": 9.86
+   },
+   {
+    "w": "paste",
+    "s": 9.86,
+    "e": 10.0
+   },
+   {
+    "w": "gaya",
+    "s": 10.0,
+    "e": 10.24
+   },
+   {
+    "w": "kamu.",
+    "s": 10.24,
+    "e": 10.64
+   }
+  ]
+ },
+ {
+  "start": 11.32,
+  "end": 14.74,
+  "text": "Di dunia psikologi, kebiasaan aneh ini punya nama ilmiah,",
+  "words": [
+   {
+    "w": "Di",
+    "s": 11.32,
+    "e": 11.42
+   },
+   {
+    "w": "dunia",
+    "s": 11.42,
+    "e": 11.74
+   },
+   {
+    "w": "psikologi,",
+    "s": 11.74,
+    "e": 12.52
+   },
+   {
+    "w": "kebiasaan",
+    "s": 12.7,
+    "e": 13.16
+   },
+   {
+    "w": "aneh",
+    "s": 13.16,
+    "e": 13.34
+   },
+   {
+    "w": "ini",
+    "s": 13.34,
+    "e": 13.64
+   },
+   {
+    "w": "punya",
+    "s": 13.64,
+    "e": 13.88
+   },
+   {
+    "w": "nama",
+    "s": 13.88,
+    "e": 14.12
+   },
+   {
+    "w": "ilmiah,",
+    "s": 14.12,
+    "e": 14.74
+   }
+  ]
+ },
+ {
+  "start": 14.98,
+  "end": 18.36,
+  "text": "yaitu badar-meinhof-phenomenen, atau frekuensi ilusi.",
+  "words": [
+   {
+    "w": "yaitu",
+    "s": 14.98,
+    "e": 15.54
+   },
+   {
+    "w": "badar",
+    "s": 15.54,
+    "e": 15.96
+   },
+   {
+    "w": "-meinhof",
+    "s": 15.96,
+    "e": 16.32
+   },
+   {
+    "w": "-phenomenen,",
+    "s": 16.32,
+    "e": 17.02
+   },
+   {
+    "w": "atau",
+    "s": 17.24,
+    "e": 17.46
+   },
+   {
+    "w": "frekuensi",
+    "s": 17.46,
+    "e": 17.98
+   },
+   {
+    "w": "ilusi.",
+    "s": 17.98,
+    "e": 18.36
+   }
+  ]
+ },
+ {
+  "start": 19.08,
+  "end": 23.84,
+  "text": "Sebenarnya jumlah barang atau orang yang pakai sepatu itu gak bertambah secara tiba-tiba di jalanan,",
+  "words": [
+   {
+    "w": "Sebenarnya",
+    "s": 19.08,
+    "e": 19.58
+   },
+   {
+    "w": "jumlah",
+    "s": 19.58,
+    "e": 19.92
+   },
+   {
+    "w": "barang",
+    "s": 19.92,
+    "e": 20.22
+   },
+   {
+    "w": "atau",
+    "s": 20.22,
+    "e": 20.42
+   },
+   {
+    "w": "orang",
+    "s": 20.42,
+    "e": 20.64
+   },
+   {
+    "w": "yang",
+    "s": 20.64,
+    "e": 20.86
+   },
+   {
+    "w": "pakai",
+    "s": 20.86,
+    "e": 21.04
+   },
+   {
+    "w": "sepatu",
+    "s": 21.04,
+    "e": 21.42
+   },
+   {
+    "w": "itu",
+    "s": 21.42,
+    "e": 21.6
+   },
+   {
+    "w": "gak",
+    "s": 21.6,
+    "e": 21.82
+   },
+   {
+    "w": "bertambah",
+    "s": 21.82,
+    "e": 22.28
+   },
+   {
+    "w": "secara",
+    "s": 22.28,
+    "e": 22.56
+   },
+   {
+    "w": "tiba",
+    "s": 22.56,
+    "e": 22.78
+   },
+   {
+    "w": "-tiba",
+    "s": 22.78,
+    "e": 22.98
+   },
+   {
+    "w": "di",
+    "s": 22.98,
+    "e": 23.16
+   },
+   {
+    "w": "jalanan,",
+    "s": 23.16,
+    "e": 23.84
+   }
+  ]
+ },
+ {
+  "start": 23.96,
+  "end": 28.98,
+  "text": "yang terjadi adalah otak kamu baru saja memasukkan informasi baru ke dalam radar kesadarannya.",
+  "words": [
+   {
+    "w": "yang",
+    "s": 23.96,
+    "e": 24.12
+   },
+   {
+    "w": "terjadi",
+    "s": 24.12,
+    "e": 24.62
+   },
+   {
+    "w": "adalah",
+    "s": 24.62,
+    "e": 25.0
+   },
+   {
+    "w": "otak",
+    "s": 25.0,
+    "e": 25.34
+   },
+   {
+    "w": "kamu",
+    "s": 25.34,
+    "e": 25.7
+   },
+   {
+    "w": "baru",
+    "s": 25.7,
+    "e": 26.12
+   },
+   {
+    "w": "saja",
+    "s": 26.12,
+    "e": 26.38
+   },
+   {
+    "w": "memasukkan",
+    "s": 26.38,
+    "e": 26.94
+   },
+   {
+    "w": "informasi",
+    "s": 26.94,
+    "e": 27.34
+   },
+   {
+    "w": "baru",
+    "s": 27.34,
+    "e": 27.62
+   },
+   {
+    "w": "ke",
+    "s": 27.62,
+    "e": 27.82
+   },
+   {
+    "w": "dalam",
+    "s": 27.82,
+    "e": 28.04
+   },
+   {
+    "w": "radar",
+    "s": 28.04,
+    "e": 28.3
+   },
+   {
+    "w": "kesadarannya.",
+    "s": 28.3,
+    "e": 28.98
+   }
+  ]
+ },
+ {
+  "start": 28.98,
+  "end": 35.38,
+  "text": "Begitu kamu beli sepatu itu, otak langsung otomatis mencatat setiap kemiripan yang tadinya diabaikan begitu saja.",
+  "words": [
+   {
+    "w": "Begitu",
+    "s": 28.98,
+    "e": 29.9
+   },
+   {
+    "w": "kamu",
+    "s": 29.9,
+    "e": 30.1
+   },
+   {
+    "w": "beli",
+    "s": 30.1,
+    "e": 30.32
+   },
+   {
+    "w": "sepatu",
+    "s": 30.32,
+    "e": 30.6
+   },
+   {
+    "w": "itu,",
+    "s": 30.6,
+    "e": 31.04
+   },
+   {
+    "w": "otak",
+    "s": 31.34,
+    "e": 31.52
+   },
+   {
+    "w": "langsung",
+    "s": 31.52,
+    "e": 31.88
+   },
+   {
+    "w": "otomatis",
+    "s": 31.88,
+    "e": 32.36
+   },
+   {
+    "w": "mencatat",
+    "s": 32.36,
+    "e": 32.8
+   },
+   {
+    "w": "setiap",
+    "s": 32.8,
+    "e": 33.14
+   },
+   {
+    "w": "kemiripan",
+    "s": 33.14,
+    "e": 33.64
+   },
+   {
+    "w": "yang",
+    "s": 33.64,
+    "e": 33.84
+   },
+   {
+    "w": "tadinya",
+    "s": 33.84,
+    "e": 34.16
+   },
+   {
+    "w": "diabaikan",
+    "s": 34.16,
+    "e": 34.68
+   },
+   {
+    "w": "begitu",
+    "s": 34.68,
+    "e": 35.0
+   },
+   {
+    "w": "saja.",
+    "s": 35.0,
+    "e": 35.38
+   }
+  ]
+ },
+ {
+  "start": 35.96,
+  "end": 41.24,
+  "text": "Jadi, dunia di sekitarmu itu tetap sama, cuma otak kamu aja yang lagi aktif banget menyorotnya sekarang.",
+  "words": [
+   {
+    "w": "Jadi,",
+    "s": 35.96,
+    "e": 36.28
+   },
+   {
+    "w": "dunia",
+    "s": 36.74,
+    "e": 36.84
+   },
+   {
+    "w": "di",
+    "s": 36.84,
+    "e": 37.0
+   },
+   {
+    "w": "sekitarmu",
+    "s": 37.0,
+    "e": 37.42
+   },
+   {
+    "w": "itu",
+    "s": 37.42,
+    "e": 37.6
+   },
+   {
+    "w": "tetap",
+    "s": 37.6,
+    "e": 37.84
+   },
+   {
+    "w": "sama,",
+    "s": 37.84,
+    "e": 38.18
+   },
+   {
+    "w": "cuma",
+    "s": 38.5,
+    "e": 38.72
+   },
+   {
+    "w": "otak",
+    "s": 38.72,
+    "e": 39.0
+   },
+   {
+    "w": "kamu",
+    "s": 39.0,
+    "e": 39.22
+   },
+   {
+    "w": "aja",
+    "s": 39.22,
+    "e": 39.44
+   },
+   {
+    "w": "yang",
+    "s": 39.44,
+    "e": 39.6
+   },
+   {
+    "w": "lagi",
+    "s": 39.6,
+    "e": 39.82
+   },
+   {
+    "w": "aktif",
+    "s": 39.82,
+    "e": 40.08
+   },
+   {
+    "w": "banget",
+    "s": 40.08,
+    "e": 40.34
+   },
+   {
+    "w": "menyorotnya",
+    "s": 40.34,
+    "e": 40.8
+   },
+   {
+    "w": "sekarang.",
+    "s": 40.8,
+    "e": 41.24
+   }
+  ]
+ },
+ {
+  "start": 41.88,
+  "end": 47.08,
+  "text": "Suka atau enggak, otak kita memang jago banget bikin kita merasa spesial padahal cuma korban pola pikir sendiri.",
+  "words": [
+   {
+    "w": "Suka",
+    "s": 41.88,
+    "e": 42.14
+   },
+   {
+    "w": "atau",
+    "s": 42.14,
+    "e": 42.34
+   },
+   {
+    "w": "enggak,",
+    "s": 42.34,
+    "e": 42.62
+   },
+   {
+    "w": "otak",
+    "s": 42.82,
+    "e": 43.02
+   },
+   {
+    "w": "kita",
+    "s": 43.02,
+    "e": 43.2
+   },
+   {
+    "w": "memang",
+    "s": 43.2,
+    "e": 43.44
+   },
+   {
+    "w": "jago",
+    "s": 43.44,
+    "e": 43.74
+   },
+   {
+    "w": "banget",
+    "s": 43.74,
+    "e": 44.0
+   },
+   {
+    "w": "bikin",
+    "s": 44.0,
+    "e": 44.32
+   },
+   {
+    "w": "kita",
+    "s": 44.32,
+    "e": 44.5
+   },
+   {
+    "w": "merasa",
+    "s": 44.5,
+    "e": 44.8
+   },
+   {
+    "w": "spesial",
+    "s": 44.8,
+    "e": 45.26
+   },
+   {
+    "w": "padahal",
+    "s": 45.26,
+    "e": 45.7
+   },
+   {
+    "w": "cuma",
+    "s": 45.7,
+    "e": 45.92
+   },
+   {
+    "w": "korban",
+    "s": 45.92,
+    "e": 46.24
+   },
+   {
+    "w": "pola",
+    "s": 46.24,
+    "e": 46.5
+   },
+   {
+    "w": "pikir",
+    "s": 46.5,
+    "e": 46.68
+   },
+   {
+    "w": "sendiri.",
+    "s": 46.68,
+    "e": 47.08
+   }
+  ]
+ },
+ {
+  "start": 47.64,
+  "end": 53.52,
+  "text": "Jangan lupa ikuti akun ini dan coba ceritakan di kolom komentar barang apa yang akhir-akhir ini mendadak sering banget kamu lihat.",
+  "words": [
+   {
+    "w": "Jangan",
+    "s": 47.64,
+    "e": 47.88
+   },
+   {
+    "w": "lupa",
+    "s": 47.88,
+    "e": 48.14
+   },
+   {
+    "w": "ikuti",
+    "s": 48.14,
+    "e": 48.4
+   },
+   {
+    "w": "akun",
+    "s": 48.4,
+    "e": 48.64
+   },
+   {
+    "w": "ini",
+    "s": 48.64,
+    "e": 48.94
+   },
+   {
+    "w": "dan",
+    "s": 48.94,
+    "e": 49.2
+   },
+   {
+    "w": "coba",
+    "s": 49.2,
+    "e": 49.48
+   },
+   {
+    "w": "ceritakan",
+    "s": 49.48,
+    "e": 49.9
+   },
+   {
+    "w": "di",
+    "s": 49.9,
+    "e": 50.04
+   },
+   {
+    "w": "kolom",
+    "s": 50.04,
+    "e": 50.24
+   },
+   {
+    "w": "komentar",
+    "s": 50.24,
+    "e": 50.8
+   },
+   {
+    "w": "barang",
+    "s": 50.8,
+    "e": 51.28
+   },
+   {
+    "w": "apa",
+    "s": 51.28,
+    "e": 51.42
+   },
+   {
+    "w": "yang",
+    "s": 51.42,
+    "e": 51.64
+   },
+   {
+    "w": "akhir",
+    "s": 51.64,
+    "e": 51.86
+   },
+   {
+    "w": "-akhir",
+    "s": 51.86,
+    "e": 52.1
+   },
+   {
+    "w": "ini",
+    "s": 52.1,
+    "e": 52.28
+   },
+   {
+    "w": "mendadak",
+    "s": 52.28,
+    "e": 52.6
+   },
+   {
+    "w": "sering",
+    "s": 52.6,
+    "e": 52.86
+   },
+   {
+    "w": "banget",
+    "s": 52.86,
+    "e": 53.04
+   },
+   {
+    "w": "kamu",
+    "s": 53.04,
+    "e": 53.26
+   },
+   {
+    "w": "lihat.",
+    "s": 53.26,
+    "e": 53.52
+   }
+  ]
+ }
+]
