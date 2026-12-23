@@ -6,7 +6,11 @@ export function noise3(seed) {
   const h = (x, y, z) => { let n = Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ Math.imul(z, 83492791) ^ Math.imul(seed, 2654435761); n = Math.imul(n ^ n >>> 13, 1274126177); return ((n ^ n >>> 16) >>> 0) / 4294967296; }, s = t => t * t * (3 - 2 * t), L = (a, b, t) => a + (b - a) * t;
   return (x, y, z) => { const X = Math.floor(x), Y = Math.floor(y), Z = Math.floor(z), u = s(x - X), v = s(y - Y), w = s(z - Z); return L(L(L(h(X, Y, Z), h(X + 1, Y, Z), u), L(h(X, Y + 1, Z), h(X + 1, Y + 1, Z), u), v), L(L(h(X, Y, Z + 1), h(X + 1, Y, Z + 1), u), L(h(X, Y + 1, Z + 1), h(X + 1, Y + 1, Z + 1), u), v), w); };
 }
-export const wet = (c, o = {}) => new THREE.MeshPhysicalMaterial({ color: c, roughness: .42, clearcoat: .7, clearcoatRoughness: .28, sheen: .4, sheenColor: new THREE.Color('#ffd0c8'), ...o });
+// tekstur jaringan: bercak merah muda halus (warna) + butir halus (bump), dipakai semua organ
+let TX = null; function tissue() { if (TX) return TX; const N = 256, n = noise3(91), mk = f => { const c = document.createElement('canvas'); c.width = c.height = N; const x = c.getContext('2d'), im = x.createImageData(N, N); for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const q = f(i / N, j / N), k = (j * N + i) * 4; im.data[k] = q[0]; im.data[k + 1] = q[1]; im.data[k + 2] = q[2]; im.data[k + 3] = 255; } x.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping; t.repeat.set(5, 2); t.anisotropy = 8; return t; };
+  const map = mk((u, v) => { const a = n(u * 5, v * 5, 1) * .6 + n(u * 13, v * 13, 4) * .4, s = Math.max(0, Math.min(1, (a - .3) / .4)), vn = Math.pow(1 - Math.abs(2 * n(u * 7 + 3, v * 7, 8) - 1), 14); return [255 - 18 * vn, 208 + 47 * s - 95 * vn, 204 + 51 * s - 90 * vn]; }); map.colorSpace = THREE.SRGBColorSpace;
+  const bump = mk((u, v) => { const a = 255 * (n(u * 30, v * 30, 2) * .6 + n(u * 62, v * 62, 6) * .4); return [a, a, a]; }); return TX = { map, bump }; }
+export const wet = (c, o = {}) => new THREE.MeshPhysicalMaterial({ color: c, map: tissue().map, bumpMap: tissue().bump, bumpScale: .9, roughness: .42, clearcoat: .7, clearcoatRoughness: .28, sheen: .4, sheenColor: new THREE.Color('#ffd0c8'), ...o });
 // tabung dengan jari-jari berubah r(f), ujung membulat
 export function vtube(pts, r, { seg = 120, rs = 22, close = true } = {}) {
   const cv = new THREE.CatmullRomCurve3(pts.map(p => V(...p)), false, 'centripetal'), g = new THREE.TubeGeometry(cv, seg, 1, rs, false), p = g.attributes.position, v = V(0, 0, 0);

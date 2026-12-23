@@ -1,2 +1,2 @@
-// Frame contoh: scene=world|close|cut|brain, hud=a|b|c|d (animasi penuh menyusul setelah ACC).
-await import('./golden.js');
+// Pintu masuk: animasi penuh (video.js). Preview cepat: ?px=.5 (resolusi 3D separuh, HUD tetap tajam).
+await import('./video.js');
