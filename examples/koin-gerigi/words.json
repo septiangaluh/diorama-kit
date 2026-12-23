@@ -1,0 +1,640 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.9,
+  "text": "Siapa yang selama ini mengira gerigi di pinggiran koin cuma buat hiasan doang?",
+  "words": [
+   {
+    "w": "Siapa",
+    "s": 0.0,
+    "e": 0.96
+   },
+   {
+    "w": "yang",
+    "s": 0.96,
+    "e": 1.22
+   },
+   {
+    "w": "selama",
+    "s": 1.22,
+    "e": 1.56
+   },
+   {
+    "w": "ini",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "mengira",
+    "s": 1.76,
+    "e": 2.16
+   },
+   {
+    "w": "gerigi",
+    "s": 2.16,
+    "e": 2.54
+   },
+   {
+    "w": "di",
+    "s": 2.54,
+    "e": 2.72
+   },
+   {
+    "w": "pinggiran",
+    "s": 2.72,
+    "e": 3.06
+   },
+   {
+    "w": "koin",
+    "s": 3.06,
+    "e": 3.34
+   },
+   {
+    "w": "cuma",
+    "s": 3.34,
+    "e": 3.6
+   },
+   {
+    "w": "buat",
+    "s": 3.6,
+    "e": 3.8
+   },
+   {
+    "w": "hiasan",
+    "s": 3.8,
+    "e": 4.16
+   },
+   {
+    "w": "doang?",
+    "s": 4.16,
+    "e": 4.9
+   }
+  ]
+ },
+ {
+  "start": 5.16,
+  "end": 9.52,
+  "text": "Padahal hal sepele ini punya sejarah kriminal yang bikin kaget di masa lalu.",
+  "words": [
+   {
+    "w": "Padahal",
+    "s": 5.16,
+    "e": 5.76
+   },
+   {
+    "w": "hal",
+    "s": 5.76,
+    "e": 6.0
+   },
+   {
+    "w": "sepele",
+    "s": 6.0,
+    "e": 6.34
+   },
+   {
+    "w": "ini",
+    "s": 6.34,
+    "e": 6.66
+   },
+   {
+    "w": "punya",
+    "s": 6.66,
+    "e": 6.9
+   },
+   {
+    "w": "sejarah",
+    "s": 6.9,
+    "e": 7.3
+   },
+   {
+    "w": "kriminal",
+    "s": 7.3,
+    "e": 7.7
+   },
+   {
+    "w": "yang",
+    "s": 7.7,
+    "e": 7.88
+   },
+   {
+    "w": "bikin",
+    "s": 7.88,
+    "e": 8.16
+   },
+   {
+    "w": "kaget",
+    "s": 8.16,
+    "e": 8.48
+   },
+   {
+    "w": "di",
+    "s": 8.48,
+    "e": 8.64
+   },
+   {
+    "w": "masa",
+    "s": 8.64,
+    "e": 8.76
+   },
+   {
+    "w": "lalu.",
+    "s": 8.76,
+    "e": 9.52
+   }
+  ]
+ },
+ {
+  "start": 9.94,
+  "end": 14.84,
+  "text": "Jadi, zaman dulu orang-orang curang sering banget mengiki sedikit pinggiran koin emas atau perak",
+  "words": [
+   {
+    "w": "Jadi,",
+    "s": 9.94,
+    "e": 10.3
+   },
+   {
+    "w": "zaman",
+    "s": 10.72,
+    "e": 10.84
+   },
+   {
+    "w": "dulu",
+    "s": 10.84,
+    "e": 11.26
+   },
+   {
+    "w": "orang",
+    "s": 11.26,
+    "e": 11.6
+   },
+   {
+    "w": "-orang",
+    "s": 11.6,
+    "e": 11.8
+   },
+   {
+    "w": "curang",
+    "s": 11.8,
+    "e": 12.08
+   },
+   {
+    "w": "sering",
+    "s": 12.08,
+    "e": 12.36
+   },
+   {
+    "w": "banget",
+    "s": 12.36,
+    "e": 12.74
+   },
+   {
+    "w": "mengiki",
+    "s": 12.74,
+    "e": 13.1
+   },
+   {
+    "w": "sedikit",
+    "s": 13.1,
+    "e": 13.44
+   },
+   {
+    "w": "pinggiran",
+    "s": 13.44,
+    "e": 13.84
+   },
+   {
+    "w": "koin",
+    "s": 13.84,
+    "e": 14.06
+   },
+   {
+    "w": "emas",
+    "s": 14.06,
+    "e": 14.32
+   },
+   {
+    "w": "atau",
+    "s": 14.32,
+    "e": 14.56
+   },
+   {
+    "w": "perak",
+    "s": 14.56,
+    "e": 14.84
+   }
+  ]
+ },
+ {
+  "start": 14.84,
+  "end": 16.4,
+  "text": "buat dikumpulin dan dijual lagi.",
+  "words": [
+   {
+    "w": "buat",
+    "s": 14.84,
+    "e": 15.04
+   },
+   {
+    "w": "dikumpulin",
+    "s": 15.04,
+    "e": 15.54
+   },
+   {
+    "w": "dan",
+    "s": 15.54,
+    "e": 15.72
+   },
+   {
+    "w": "dijual",
+    "s": 15.72,
+    "e": 16.0
+   },
+   {
+    "w": "lagi.",
+    "s": 16.0,
+    "e": 16.4
+   }
+  ]
+ },
+ {
+  "start": 16.86,
+  "end": 22.1,
+  "text": "Biar aksi licik ini ketahuan, para pembuat koin akhirnya mutusin buat bikin pola gerigi di pinggirannya.",
+  "words": [
+   {
+    "w": "Biar",
+    "s": 16.86,
+    "e": 17.14
+   },
+   {
+    "w": "aksi",
+    "s": 17.14,
+    "e": 17.4
+   },
+   {
+    "w": "licik",
+    "s": 17.4,
+    "e": 17.7
+   },
+   {
+    "w": "ini",
+    "s": 17.7,
+    "e": 17.86
+   },
+   {
+    "w": "ketahuan,",
+    "s": 17.86,
+    "e": 18.54
+   },
+   {
+    "w": "para",
+    "s": 18.82,
+    "e": 18.94
+   },
+   {
+    "w": "pembuat",
+    "s": 18.94,
+    "e": 19.28
+   },
+   {
+    "w": "koin",
+    "s": 19.28,
+    "e": 19.6
+   },
+   {
+    "w": "akhirnya",
+    "s": 19.6,
+    "e": 20.0
+   },
+   {
+    "w": "mutusin",
+    "s": 20.0,
+    "e": 20.44
+   },
+   {
+    "w": "buat",
+    "s": 20.44,
+    "e": 20.6
+   },
+   {
+    "w": "bikin",
+    "s": 20.6,
+    "e": 20.86
+   },
+   {
+    "w": "pola",
+    "s": 20.86,
+    "e": 21.08
+   },
+   {
+    "w": "gerigi",
+    "s": 21.08,
+    "e": 21.4
+   },
+   {
+    "w": "di",
+    "s": 21.4,
+    "e": 21.56
+   },
+   {
+    "w": "pinggirannya.",
+    "s": 21.56,
+    "e": 22.1
+   }
+  ]
+ },
+ {
+  "start": 22.56,
+  "end": 27.36,
+  "text": "Kalau koinnya polos atau pinggirannya berkurang, artinya koin itu udah dipotong dan gak utuh lagi.",
+  "words": [
+   {
+    "w": "Kalau",
+    "s": 22.56,
+    "e": 22.8
+   },
+   {
+    "w": "koinnya",
+    "s": 22.8,
+    "e": 23.26
+   },
+   {
+    "w": "polos",
+    "s": 23.26,
+    "e": 23.56
+   },
+   {
+    "w": "atau",
+    "s": 23.56,
+    "e": 23.8
+   },
+   {
+    "w": "pinggirannya",
+    "s": 23.8,
+    "e": 24.26
+   },
+   {
+    "w": "berkurang,",
+    "s": 24.26,
+    "e": 24.94
+   },
+   {
+    "w": "artinya",
+    "s": 25.14,
+    "e": 25.5
+   },
+   {
+    "w": "koin",
+    "s": 25.5,
+    "e": 25.8
+   },
+   {
+    "w": "itu",
+    "s": 25.8,
+    "e": 25.96
+   },
+   {
+    "w": "udah",
+    "s": 25.96,
+    "e": 26.1
+   },
+   {
+    "w": "dipotong",
+    "s": 26.1,
+    "e": 26.48
+   },
+   {
+    "w": "dan",
+    "s": 26.48,
+    "e": 26.64
+   },
+   {
+    "w": "gak",
+    "s": 26.64,
+    "e": 26.78
+   },
+   {
+    "w": "utuh",
+    "s": 26.78,
+    "e": 26.98
+   },
+   {
+    "w": "lagi.",
+    "s": 26.98,
+    "e": 27.36
+   }
+  ]
+ },
+ {
+  "start": 27.84,
+  "end": 29.92,
+  "text": "Pinter banget kan cara mereka ngamanin uang?",
+  "words": [
+   {
+    "w": "Pinter",
+    "s": 27.84,
+    "e": 28.1
+   },
+   {
+    "w": "banget",
+    "s": 28.1,
+    "e": 28.4
+   },
+   {
+    "w": "kan",
+    "s": 28.4,
+    "e": 28.6
+   },
+   {
+    "w": "cara",
+    "s": 28.6,
+    "e": 28.78
+   },
+   {
+    "w": "mereka",
+    "s": 28.78,
+    "e": 29.06
+   },
+   {
+    "w": "ngamanin",
+    "s": 29.06,
+    "e": 29.48
+   },
+   {
+    "w": "uang?",
+    "s": 29.48,
+    "e": 29.92
+   }
+  ]
+ },
+ {
+  "start": 29.92,
+  "end": 34.04,
+  "text": "Coba cek dompet kalian sekarang, koin apa aja yang masih punya gerigi ini?",
+  "words": [
+   {
+    "w": "Coba",
+    "s": 29.92,
+    "e": 30.74
+   },
+   {
+    "w": "cek",
+    "s": 30.74,
+    "e": 30.98
+   },
+   {
+    "w": "dompet",
+    "s": 30.98,
+    "e": 31.24
+   },
+   {
+    "w": "kalian",
+    "s": 31.24,
+    "e": 31.46
+   },
+   {
+    "w": "sekarang,",
+    "s": 31.46,
+    "e": 32.04
+   },
+   {
+    "w": "koin",
+    "s": 32.32,
+    "e": 32.46
+   },
+   {
+    "w": "apa",
+    "s": 32.46,
+    "e": 32.72
+   },
+   {
+    "w": "aja",
+    "s": 32.72,
+    "e": 32.9
+   },
+   {
+    "w": "yang",
+    "s": 32.9,
+    "e": 33.04
+   },
+   {
+    "w": "masih",
+    "s": 33.04,
+    "e": 33.26
+   },
+   {
+    "w": "punya",
+    "s": 33.26,
+    "e": 33.44
+   },
+   {
+    "w": "gerigi",
+    "s": 33.44,
+    "e": 33.7
+   },
+   {
+    "w": "ini?",
+    "s": 33.7,
+    "e": 34.04
+   }
+  ]
+ },
+ {
+  "start": 34.52,
+  "end": 39.86,
+  "text": "Biar gak ketinggalan fakta unik lainnya, buruan ikuti akun ini dan tulis pendapat kalian di kolom komentar ya.",
+  "words": [
+   {
+    "w": "Biar",
+    "s": 34.52,
+    "e": 34.68
+   },
+   {
+    "w": "gak",
+    "s": 34.68,
+    "e": 34.84
+   },
+   {
+    "w": "ketinggalan",
+    "s": 34.84,
+    "e": 35.32
+   },
+   {
+    "w": "fakta",
+    "s": 35.32,
+    "e": 35.52
+   },
+   {
+    "w": "unik",
+    "s": 35.52,
+    "e": 35.78
+   },
+   {
+    "w": "lainnya,",
+    "s": 35.78,
+    "e": 36.34
+   },
+   {
+    "w": "buruan",
+    "s": 36.56,
+    "e": 36.88
+   },
+   {
+    "w": "ikuti",
+    "s": 36.88,
+    "e": 37.18
+   },
+   {
+    "w": "akun",
+    "s": 37.18,
+    "e": 37.42
+   },
+   {
+    "w": "ini",
+    "s": 37.42,
+    "e": 37.74
+   },
+   {
+    "w": "dan",
+    "s": 37.74,
+    "e": 38.08
+   },
+   {
+    "w": "tulis",
+    "s": 38.08,
+    "e": 38.36
+   },
+   {
+    "w": "pendapat",
+    "s": 38.36,
+    "e": 38.68
+   },
+   {
+    "w": "kalian",
+    "s": 38.68,
+    "e": 38.96
+   },
+   {
+    "w": "di",
+    "s": 38.96,
+    "e": 39.12
+   },
+   {
+    "w": "kolom",
+    "s": 39.12,
+    "e": 39.3
+   },
+   {
+    "w": "komentar",
+    "s": 39.3,
+    "e": 39.64
+   },
+   {
+    "w": "ya.",
+    "s": 39.64,
+    "e": 39.86
+   }
+  ]
+ }
+]

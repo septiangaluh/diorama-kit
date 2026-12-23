@@ -1,0 +1,26 @@
+// Caption per kelompok kata. Waktu kata dari faster-whisper medium (words.json). key = sorotan.
+const P = (t1, ...ws) => ({ t0: ws[0][1] - .06, t1, words: ws.map(([w, t, k, nl]) => ({ w, t, key: !!k, nl: !!nl })) });
+export const CAPTIONS = [
+  P(6.88, ['Padahal,', 5.16], ['hal', 5.76], ['sepele', 6.0, 1], ['ini', 6.34]),
+  P(8.1, ['punya', 6.92], ['sejarah', 7.0], ['kriminal', 7.3, 1, 1]),
+  P(9.6, ['yang', 8.16], ['bikin', 8.2], ['kaget', 8.3, 1], ['di', 8.48, 0, 1], ['masa', 8.64], ['lalu.', 8.76]),
+  P(12.02, ['Zaman', 10.62], ['dulu,', 10.84], ['orang-orang', 11.26, 0, 1], ['curang', 11.8, 1]),
+  P(13.78, ['sering', 12.08], ['banget', 12.36], ['mengikis', 12.74, 1, 1], ['sedikit', 13.1]),
+  P(14.8, ['pinggiran', 13.8], ['koin', 13.84], ['emas', 14.06, 1, 1], ['atau', 14.32], ['perak', 14.56, 1]),
+  P(16.6, ['buat', 14.86], ['dikumpulin', 15.04], ['dan', 15.54, 0, 1], ['dijual', 15.72, 1], ['lagi.', 16.0]),
+  P(18.7, ['Biar', 16.86], ['aksi', 17.14], ['licik', 17.4, 1], ['ini', 17.7, 0, 1], ['ketahuan,', 17.86, 1]),
+  P(19.96, ['para', 18.8], ['pembuat', 18.94], ['koin', 19.28, 0, 1], ['akhirnya', 19.6]),
+  P(21.36, ['mutusin', 20.02], ['buat', 20.44], ['bikin', 20.6, 0, 1], ['pola', 20.86], ['gerigi', 21.08, 1]),
+  P(22.4, ['di', 21.42], ['pinggirannya.', 21.56, 1]),
+  P(23.76, ['Kalau', 22.56], ['koinnya', 22.8], ['polos', 23.26, 1]),
+  P(25.05, ['atau', 23.82], ['pinggirannya', 23.88], ['berkurang,', 24.26, 1, 1]),
+  P(26.4, ['artinya', 25.14], ['koin', 25.5], ['itu', 25.8], ['udah', 25.96, 0, 1], ['dipotong', 26.1, 1]),
+  P(27.6, ['dan', 26.48], ['gak', 26.64], ['utuh', 26.78, 1], ['lagi.', 26.98]),
+  P(29.85, ['Pintar', 27.84, 1], ['banget', 28.1], ['kan', 28.4], ['cara', 28.6, 0, 1], ['ngamanin', 29.06], ['uang?', 29.48, 1]),
+  P(32.05, ['Coba', 30.0], ['cek', 30.74], ['dompet', 30.98, 1], ['kalian', 31.24, 0, 1], ['sekarang,', 31.46]),
+  P(34.25, ['koin', 32.32], ['apa', 32.46], ['aja', 32.72], ['yang', 32.9, 0], ['masih', 33.04, 0, 1], ['punya', 33.26], ['gerigi?', 33.44, 1]),
+  P(36.3, ['Biar', 34.52], ['gak', 34.68], ['ketinggalan', 34.84], ['fakta', 35.32, 1, 1], ['unik', 35.52, 1], ['lainnya,', 35.78]),
+  P(37.72, ['buruan', 36.56], ['ikuti', 36.88, 1], ['akun', 37.18], ['ini', 37.42]),
+  P(38.94, ['dan', 37.78], ['tulis', 38.08], ['pendapat', 38.36, 1, 1], ['kalian', 38.68]),
+  P(40.2, ['di', 38.98], ['kolom', 39.12], ['komentar', 39.3, 1], ['ya.', 39.64]),
+];
