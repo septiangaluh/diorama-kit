@@ -17,7 +17,7 @@ export function buildPerson({ arms = 'table', legs = true } = {}) {
   // baju, leher, dinding dalam
   const shirt = mesh(torsoGeo(-.12, 2.7), cutMat(M(SHIRT, { roughness: .85, side: THREE.DoubleSide }), win, U)); const neck = mesh(torsoGeo(2.55, 3.15, .97), M(SKIN));
   const inner = mesh(torsoGeo(-.1, 2.6, .95), M('#7c2b35', { side: THREE.BackSide, roughness: .8 })); inner.castShadow = false;
-  const collar = mesh(O.vtube(Array.from({ length: 25 }, (_, i) => { const p = surf(i / 24 * 2 * Math.PI, 2.68, 1.03); return [p.x, p.y - .05 * Math.cos(i / 24 * 6.283), p.z]; }), () => .055, { close: false }), M('#238570'));
+  const collar = mesh(O.vtube(Array.from({ length: 25 }, (_, i) => { const p = surf(Math.PI + i / 24 * 2 * Math.PI, 2.68, 1.03); return [p.x, p.y - .05 * Math.cos(Math.PI + i / 24 * 6.283), p.z]; }), () => .055, { close: false }), M('#238570'));
   // bibir potongan: kain, kulit, lemak
   const rims = [[1.012, 1.0, .036, '#238570'], [.985, .955, .04, SKIN], [.965, .905, .038, '#f3d27e']].map(([k, s, r, c]) => { const m = mesh(new THREE.BufferGeometry(), M(c, { roughness: .6 })); m.castShadow = false; return { m, k, s, r }; });
   let lastO = -1; const setRims = o => { if (Math.abs(o - lastO) < 1e-4) return; lastO = o; doRims(o); }; const doRims = o => rims.forEach(({ m, k, s, r }) => { m.visible = o > .03; if (!m.visible) return; const pts = []; for (let i = 0; i < 96; i++) { const a = i / 96 * 2 * Math.PI, c = Math.cos(a), q = Math.sin(a), e = 2 / WIN.p, th = Math.sign(c) * Math.pow(Math.abs(c), e) * WIN.ta * o * s, y = WIN.yc + Math.sign(q) * Math.pow(Math.abs(q), e) * WIN.hb * o * s; pts.push(surf(th, y, k)); } m.geometry.dispose(); m.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 240, r, 10, true); });

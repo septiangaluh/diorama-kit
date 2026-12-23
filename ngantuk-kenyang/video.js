@@ -122,4 +122,15 @@ function draw(t, x) {
   } else { const hd = scrObj(wd.person.head, .7, .7, .3); zzz(x, t, 6.6, 7.7, hd); zzz(x, t, 38.9, 42.3, hd); names(x, t); comment(x, t); follow(x, t); }
   caption(x, t);
 }
-st.start({ draw });
+// ───── thumbnail: ?thumb=1 (zona Y 380-1500, judul rata tengah x 540)
+const THUMB = Q.get('thumb') === '1';
+function thumb(x) {
+  x.clearRect(0, 0, W, H); const g = x.createRadialGradient(540, 960, 420, 540, 960, 1150); g.addColorStop(0, 'rgba(10,8,40,0)'); g.addColorStop(1, 'rgba(8,6,30,.78)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  pill(x, 540, 410, 'FAKTA TUBUH', { fs: 32, bg: PAL.mint });
+  const row = (s, y, bg, fg, fs, rot) => { x.save(); x.font = '900 ' + fs + 'px ' + SANS; const w = x.measureText(s).width + 56; x.translate(540, y); x.rotate(rot); x.fillStyle = 'rgba(8,8,24,.85)'; x.beginPath(); x.roundRect(-w / 2 + 10, -fs * .62 + 11, w, fs * 1.24, 14); x.fill(); x.fillStyle = bg; x.beginPath(); x.roundRect(-w / 2, -fs * .62, w, fs * 1.24, 14); x.fill(); x.lineWidth = 6; x.strokeStyle = PAL.ink; x.stroke(); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = fg; x.fillText(s, 0, 5); x.restore(); };
+  row('HABIS MAKAN', 518, PAL.paper, PAL.ink, 92, -.015); row('KOK NGANTUK?', 632, PAL.mark, PAL.ink, 94, .012);
+  zzz(x, 1.35, 0, 99, [735, 1010]);
+  x.save(); x.font = '700 30px ' + SANS; x.textAlign = 'center'; x.globalAlpha = .8; x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 8; x.fillStyle = '#fff'; x.fillText('@dijelaskeun', 540, 1390); x.restore();
+}
+if (THUMB) { const T0 = 25.7; st.onFrame = () => { onFrame(T0); pp.lids(.9); const vw = 3.78, VH = vw * H / W, a = -.2, e = .16, tg = [0, 4.45, 0], D = 60; cam.left = -vw / 2; cam.right = vw / 2; cam.top = VH * 1035 / H; cam.bottom = -VH * (1 - 1035 / H); cam.updateProjectionMatrix(); cam.position.set(tg[0] + D * Math.cos(e) * Math.sin(a), tg[1] + D * Math.sin(e), tg[2] + D * Math.cos(e) * Math.cos(a)); cam.lookAt(...tg); cam.updateMatrixWorld(); postB.tilt.str.value = 0; rd.toneMappingExposure = 1.12; }; }
+st.start({ draw: THUMB ? (t, x) => thumb(x) : draw });
