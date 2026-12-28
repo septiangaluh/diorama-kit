@@ -23,3 +23,7 @@ Contoh jadi: `examples/ikan-mas`, `examples/hp-panas`, `examples/kawah-putih` (v
 - `examples/hp-panas/`: video penuh "Kenapa HP cepat panas" (`video.js`, `script.js`, `score.json`).
 - `skill/`: skill `/diorama-bongkar`. Pasang dengan `python tools/dk.py install-skill`.
 - Lisensi: MIT (lihat `LICENSE`). Lisensi pihak ketiga: `THIRD_PARTY_LICENSES.md`.
+
+## Gaya kedua: sinematik perspektif
+- `/diorama-sinematik <topik>`: skill di `.claude/skills/diorama-sinematik`, terbaca otomatis saat Claude Code dibuka di repo ini. Dunia dan tema sama, kameranya `engine/cine.js`.
+- Panduan: `guides/sinematik.md`. Kerangka: `python tools/dk.py new <nama> --gaya sinematik`. Contoh: `examples/hp-panas/sinematik.js` (`scene=sinematik`).

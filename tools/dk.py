@@ -3,7 +3,7 @@
 
 Perintah:
   doctor                          cek node, lemo-opuscar, berkas engine
-  new <nama>                      buat proyek baru dari templates/topic di ~/Videos/video-style/<nama> (engine disalin)
+  new <nama> [--gaya sinematik]   buat proyek baru dari templates/topic di ~/Videos/video-style/<nama> (engine disalin)
   sync <proyek>                   salin engine/ terbaru ke <proyek>/engine
   check <proyek>                  periksa sintaks semua .js proyek
   still <proyek> <t...> [opsi]    render still (otomatis sync). Opsi: --q "scene=world&hud=a" --prefix x --size 1080x1920
@@ -54,11 +54,15 @@ def doctor():
     sys.exit(0 if ok else 1)
 
 
-def new(name):
+def new(name, gaya='bongkar'):
+    if gaya not in ('bongkar', 'sinematik'):
+        sys.exit(f'gaya tidak dikenal: {gaya} (pilih bongkar atau sinematik)')
     dst = OUT / name
     if dst.exists():
         sys.exit(f'sudah ada: {dst}')
     shutil.copytree(KIT / 'templates' / 'topic', dst)
+    if gaya != 'bongkar':
+        shutil.copytree(KIT / 'templates' / gaya, dst, dirs_exist_ok=True)
     (dst / 'stills').mkdir(exist_ok=True)
     sync(dst)
     print('proyek baru:', dst)
@@ -141,7 +145,7 @@ def main():
         print(__doc__); return
     c = a[0]
     if c == 'doctor': doctor()
-    elif c == 'new': new(a[1])
+    elif c == 'new': new(a[1], a[a.index('--gaya') + 1] if '--gaya' in a else 'bongkar')
     elif c == 'sync': sync(proj_path(a[1]))
     elif c == 'check': check(proj_path(a[1]))
     elif c == 'still': still(proj_path(a[1]), a[2:])

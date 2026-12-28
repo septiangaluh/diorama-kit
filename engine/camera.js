@@ -31,8 +31,17 @@ export function placeOrbit(cam, target, d, az, el) {
 // Lambung cembung (hull) layar dari 8 sudut kotak pembatas sebuah objek. Dipakai penempatan label bertumpuk.
 export function screenHull(obj, cam, W, H) {
   const b = new THREE.Box3().setFromObject(obj), pts = []; for (const x of [b.min.x, b.max.x]) for (const y of [b.min.y, b.max.y]) for (const z of [b.min.z, b.max.z]) pts.push(project(cam, W, H, new THREE.Vector3(x, y, z)));
+  return convex(pts);
+}
+function convex(pts) {
   pts.sort((a, c) => a[0] - c[0] || a[1] - c[1]); const cr = (o, a, c) => (a[0] - o[0]) * (c[1] - o[1]) - (a[1] - o[1]) * (c[0] - o[0]), lo = [], up = [];
   for (const p of pts) { while (lo.length > 1 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); }
   for (const p of pts.slice().reverse()) { while (up.length > 1 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); }
   return lo.slice(0, -1).concat(up.slice(0, -1));
+}
+// Lambung layar dari titik mesh asli (bukan kotak pembatas): penunjuk label menempel di benda pada kamera perspektif atau sudut rendah. Pakai: exp.hulls(meshHull).
+export function meshHull(obj, cam, W, H) {
+  const pts = [], v = new THREE.Vector3(); obj.updateMatrixWorld(true);
+  obj.traverse(m => { const a = m.isMesh && !m.isInstancedMesh && m.visible && m.geometry.attributes.position; if (!a) return; const st = Math.max(1, Math.floor(a.count / 1500)); for (let i = 0; i < a.count; i += st) pts.push(project(cam, W, H, v.fromBufferAttribute(a, i).applyMatrix4(m.matrixWorld))); });
+  return pts.length ? convex(pts) : screenHull(obj, cam, W, H);
 }

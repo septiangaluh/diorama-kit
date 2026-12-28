@@ -158,4 +158,7 @@ export const LAYERS = [
   { id: 'battery', nama: 'Baterai', build: buildBattery, y: .375 }, { id: 'frame', nama: 'Rangka', build: buildFrame, y: .53 }, { id: 'display', nama: 'Layar', build: buildDisplay, y: .65 }, { id: 'glass', nama: 'Kaca depan', build: buildGlass, y: .715 }];
 export const MID = .3575;
 // Ponsel utuh (lapis menumpuk rapat) dengan kaca di atas; skala s. Pusat bawah ponsel di y=0.
-export function assembledPhone(s = 1) { const g = new THREE.Group(); for (const l of LAYERS) { const p = l.build(); p.position.y = l.y; g.add(p); } g.scale.setScalar(s); return g; }
+// shell: dinding samping penuh supaya ponsel tertutup rapat saat dilihat dari dekat setinggi meja (gaya sinematik)
+export function assembledPhone(s = 1, { shell = false } = {}) { const g = new THREE.Group(); for (const l of LAYERS) { const p = l.build(); p.position.y = l.y; g.add(p); }
+  if (shell) { const sh = rrShape(W + .02, L + .02, R0 + .01); sh.holes.push(rrPath(W - .1, L - .1, R0 - .05)); const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: .72, bevelEnabled: false, curveSegments: 24 }), new THREE.MeshStandardMaterial({ color: '#8d949c', roughness: .35, metalness: .55 })); m.rotation.x = -Math.PI / 2; m.position.y = -.02; g.add(m); }
+  g.scale.setScalar(s); return g; }

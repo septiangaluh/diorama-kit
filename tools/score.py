@@ -231,6 +231,7 @@ def main():
     spec = json.load(open(sys.argv[1], encoding='utf-8')); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     global rng; rng = np.random.default_rng(spec.get('seed', 7))
     voice, vsr = sf.read(spec['voice'], dtype='float64') if spec['voice'].endswith('.wav') else (None, None)
+    if voice is not None and vsr != SR: voice = None
     if voice is None:
         tmp = os.path.join(out, 'voice_tmp.wav'); subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', spec['voice'], '-ar', str(SR), '-ac', '1', tmp], check=True); voice, vsr = sf.read(tmp, dtype='float64')
     if voice.ndim > 1: voice = voice.mean(axis=1)

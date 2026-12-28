@@ -10,10 +10,12 @@ import { buildWorld, PHONE, DESK } from './world.js';
 import { PARTS, HEAT, FACT } from './topic.js';
 import { getTheme } from './engine/theme.js';
 import { buildVideo } from './video.js';
+import { buildSinematik } from './sinematik.js';
 const st = createStage(), { W, H, Q, rd, sc } = st, SCENE = st.scene || 'room', HS = st.hud;
 const TH = getTheme(Q.get('theme') || 'bongkar');
 let ZOOM = 1, post, cam, onFrame, exp = null, vid = null;
 if (SCENE === 'video') { vid = await buildVideo(st, TH); st.hud = 'video'; cam = vid.cam; post = vid.post; onFrame = vid.onFrame; }
+else if (SCENE === 'sinematik') { vid = await buildSinematik(st, TH); st.hud = 'video'; cam = vid.cam; post = vid.post; onFrame = vid.onFrame; }
 else if (SCENE === 'room') {
   rd.toneMappingExposure = 1.0; sc.background = TH.bg.room();
   const wd = buildWorld({ cake: TH.board.cake }); sc.add(wd.group);

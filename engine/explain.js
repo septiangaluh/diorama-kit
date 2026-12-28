@@ -55,7 +55,7 @@ export function makeExplain(st, cfg) {
   const api = { cam, post, rig, zoom: baseZoom, focus, ex: null, exFn: null, camId: '', camK: 0, azOff: 0, elOff: 0, shiftX: 0, shiftY: 0, lightK: 1, push: 1, focusAz: 0, fitMx: 1.2, fitMy: 1.4 };
   api.proj = (id, an) => { const P = parts[id], v = P.localToWorld(P.userData.anchors[an].clone()); return project(cam, W, H, v); };
   const noHeat = fn => { const hid = Object.values(heats).map(h => [h.group.parent, h.group]); hid.forEach(([p, g]) => p.remove(g)); try { return fn(); } finally { hid.forEach(([p, g]) => p.add(g)); } };   // kotak pembatas tanpa overlay panas (gelombang naik melebarkan kotak)
-  api.hulls = () => noHeat(() => { const R = {}; for (const d of defs) R[d.id] = screenHull(parts[d.id], cam, W, H); return R; });
+  api.hulls = (hull = screenHull) => noHeat(() => { const R = {}; for (const d of defs) R[d.id] = hull(parts[d.id], cam, W, H); return R; });
   api.rects = () => noHeat(() => { const R = {}; if (body.group.children.length) R.body = screenRect(body.group, cam, W, H); for (const d of defs) R[d.id] = screenRect(parts[d.id], cam, W, H); return R; });
   const L = (a, b, k) => k >= 1 ? b : a + (b - a) * k;
   const fitOrbit = (b, az0, el0, mx, my) => { const c = b.getCenter(new THREE.Vector3()), dir = new THREE.Vector3(Math.sin(az0) * Math.cos(el0), Math.sin(el0), Math.cos(az0) * Math.cos(el0)), rt = new THREE.Vector3(0, 1, 0).cross(dir).normalize(), up = dir.clone().cross(rt).normalize();

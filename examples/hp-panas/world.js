@@ -22,7 +22,7 @@ export function buildWorld(opts = {}) {
   { const bk = new THREE.Mesh(new THREE.CylinderGeometry(.8, .65, .9, 18, 1, true), new THREE.MeshStandardMaterial({ color: '#c9a36a', roughness: .9, side: THREE.DoubleSide })); bk.position.set(1.0, .45, 4.8); bk.castShadow = true; g.add(bk); const bo = new THREE.Mesh(new THREE.CircleGeometry(.6, 16), M('#8a6a3c')); bo.rotation.x = -Math.PI / 2; bo.position.set(1.0, .05, 4.8); g.add(bo); }
   { const rug = new THREE.Mesh(new THREE.CylinderGeometry(2.4, 2.4, .05, 40), M('#c76a4a', { roughness: 1 })); rug.position.set(-1.6, .025, 3.2); rug.receiveShadow = true; g.add(rug); const r2 = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, .06, 40), M('#efe3cf', { roughness: 1 })); r2.position.set(-1.6, .03, 3.2); g.add(r2); }
   wallOutlet(g, { x: 7.6, y: 3.7, z: -H });
-  const ph = assembledPhone(PHONE.s); ph.position.set(PHONE.x, top + .06, PHONE.z); ph.rotation.y = Math.PI / 2 + .12; g.add(ph); api.phone = ph;
+  const ph = assembledPhone(PHONE.s, { shell: !!opts.shell }); ph.position.set(PHONE.x, top + .06, PHONE.z); ph.rotation.y = Math.PI / 2 + .12; g.add(ph); api.phone = ph;
   ph.traverse(o => { if (o.isMesh) o.castShadow = true; });
   charger(g, R, { wall: [7.6, 3.7, -H], end: [PHONE.x + 1.55, top + .1, PHONE.z + .08], deskY: top });
   api.room = rb; return api;
