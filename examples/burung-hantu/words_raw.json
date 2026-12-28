@@ -1,0 +1,701 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.44,
+  "text": "Pernah nggak bayangin punya mata yang nggak bisa melirik sama sekali,",
+  "words": [
+   {
+    "w": "Pernah",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": "nggak",
+    "s": 0.66,
+    "e": 1.0
+   },
+   {
+    "w": "bayangin",
+    "s": 1.0,
+    "e": 2.0
+   },
+   {
+    "w": "punya",
+    "s": 2.0,
+    "e": 2.26
+   },
+   {
+    "w": "mata",
+    "s": 2.26,
+    "e": 2.66
+   },
+   {
+    "w": "yang",
+    "s": 2.66,
+    "e": 2.92
+   },
+   {
+    "w": "nggak",
+    "s": 2.92,
+    "e": 3.1
+   },
+   {
+    "w": "bisa",
+    "s": 3.1,
+    "e": 3.36
+   },
+   {
+    "w": "melirik",
+    "s": 3.36,
+    "e": 3.8
+   },
+   {
+    "w": "sama",
+    "s": 3.8,
+    "e": 4.02
+   },
+   {
+    "w": "sekali,",
+    "s": 4.02,
+    "e": 4.44
+   }
+  ]
+ },
+ {
+  "start": 5.04,
+  "end": 7.08,
+  "text": "tapi kepala bisa putar hampir penuh?",
+  "words": [
+   {
+    "w": "tapi",
+    "s": 5.04,
+    "e": 5.18
+   },
+   {
+    "w": "kepala",
+    "s": 5.18,
+    "e": 5.7
+   },
+   {
+    "w": "bisa",
+    "s": 5.7,
+    "e": 5.96
+   },
+   {
+    "w": "putar",
+    "s": 5.96,
+    "e": 6.3
+   },
+   {
+    "w": "hampir",
+    "s": 6.3,
+    "e": 6.54
+   },
+   {
+    "w": "penuh?",
+    "s": 6.54,
+    "e": 7.08
+   }
+  ]
+ },
+ {
+  "start": 7.42,
+  "end": 8.62,
+  "text": "Pasti serem banget kan?",
+  "words": [
+   {
+    "w": "Pasti",
+    "s": 7.42,
+    "e": 7.8
+   },
+   {
+    "w": "serem",
+    "s": 7.8,
+    "e": 8.0
+   },
+   {
+    "w": "banget",
+    "s": 8.0,
+    "e": 8.3
+   },
+   {
+    "w": "kan?",
+    "s": 8.3,
+    "e": 8.62
+   }
+  ]
+ },
+ {
+  "start": 9.1,
+  "end": 13.48,
+  "text": "Tapi hal inilah yang jadi keahlian super dari burung hantu.",
+  "words": [
+   {
+    "w": "Tapi",
+    "s": 9.1,
+    "e": 9.74
+   },
+   {
+    "w": "hal",
+    "s": 9.74,
+    "e": 10.12
+   },
+   {
+    "w": "inilah",
+    "s": 10.12,
+    "e": 10.48
+   },
+   {
+    "w": "yang",
+    "s": 10.48,
+    "e": 10.72
+   },
+   {
+    "w": "jadi",
+    "s": 10.72,
+    "e": 11.04
+   },
+   {
+    "w": "keahlian",
+    "s": 11.04,
+    "e": 11.5
+   },
+   {
+    "w": "super",
+    "s": 11.5,
+    "e": 11.86
+   },
+   {
+    "w": "dari",
+    "s": 11.86,
+    "e": 12.2
+   },
+   {
+    "w": "burung",
+    "s": 12.2,
+    "e": 12.5
+   },
+   {
+    "w": "hantu.",
+    "s": 12.5,
+    "e": 13.48
+   }
+  ]
+ },
+ {
+  "start": 13.66,
+  "end": 17.92,
+  "text": "Hewan malam yang satu ini punya anatomi tubuh yang benar-benar di luar nalar kita.",
+  "words": [
+   {
+    "w": "Hewan",
+    "s": 13.66,
+    "e": 13.88
+   },
+   {
+    "w": "malam",
+    "s": 13.88,
+    "e": 14.2
+   },
+   {
+    "w": "yang",
+    "s": 14.2,
+    "e": 14.36
+   },
+   {
+    "w": "satu",
+    "s": 14.36,
+    "e": 14.58
+   },
+   {
+    "w": "ini",
+    "s": 14.58,
+    "e": 14.88
+   },
+   {
+    "w": "punya",
+    "s": 14.88,
+    "e": 15.18
+   },
+   {
+    "w": "anatomi",
+    "s": 15.18,
+    "e": 15.68
+   },
+   {
+    "w": "tubuh",
+    "s": 15.68,
+    "e": 16.08
+   },
+   {
+    "w": "yang",
+    "s": 16.08,
+    "e": 16.34
+   },
+   {
+    "w": "benar",
+    "s": 16.34,
+    "e": 16.62
+   },
+   {
+    "w": "-benar",
+    "s": 16.62,
+    "e": 16.94
+   },
+   {
+    "w": "di",
+    "s": 16.94,
+    "e": 17.12
+   },
+   {
+    "w": "luar",
+    "s": 17.12,
+    "e": 17.32
+   },
+   {
+    "w": "nalar",
+    "s": 17.32,
+    "e": 17.54
+   },
+   {
+    "w": "kita.",
+    "s": 17.54,
+    "e": 17.92
+   }
+  ]
+ },
+ {
+  "start": 18.64,
+  "end": 23.02,
+  "text": "Mata mereka ternyata tidak bisa melirik bebas ke samping seperti mata manusia.",
+  "words": [
+   {
+    "w": "Mata",
+    "s": 18.64,
+    "e": 18.78
+   },
+   {
+    "w": "mereka",
+    "s": 18.78,
+    "e": 19.3
+   },
+   {
+    "w": "ternyata",
+    "s": 19.3,
+    "e": 19.94
+   },
+   {
+    "w": "tidak",
+    "s": 19.94,
+    "e": 20.18
+   },
+   {
+    "w": "bisa",
+    "s": 20.18,
+    "e": 20.44
+   },
+   {
+    "w": "melirik",
+    "s": 20.44,
+    "e": 20.8
+   },
+   {
+    "w": "bebas",
+    "s": 20.8,
+    "e": 21.16
+   },
+   {
+    "w": "ke",
+    "s": 21.16,
+    "e": 21.32
+   },
+   {
+    "w": "samping",
+    "s": 21.32,
+    "e": 21.68
+   },
+   {
+    "w": "seperti",
+    "s": 21.68,
+    "e": 22.04
+   },
+   {
+    "w": "mata",
+    "s": 22.04,
+    "e": 22.3
+   },
+   {
+    "w": "manusia.",
+    "s": 22.3,
+    "e": 23.02
+   }
+  ]
+ },
+ {
+  "start": 23.44,
+  "end": 29.06,
+  "text": "Sebagai gantinya, Tuhan membekali mereka dengan empat belas ruas tulang leher yang super lentur.",
+  "words": [
+   {
+    "w": "Sebagai",
+    "s": 23.44,
+    "e": 23.78
+   },
+   {
+    "w": "gantinya,",
+    "s": 23.78,
+    "e": 24.38
+   },
+   {
+    "w": "Tuhan",
+    "s": 24.8,
+    "e": 25.0
+   },
+   {
+    "w": "membekali",
+    "s": 25.0,
+    "e": 25.5
+   },
+   {
+    "w": "mereka",
+    "s": 25.5,
+    "e": 25.92
+   },
+   {
+    "w": "dengan",
+    "s": 25.92,
+    "e": 26.24
+   },
+   {
+    "w": "empat",
+    "s": 26.24,
+    "e": 26.62
+   },
+   {
+    "w": "belas",
+    "s": 26.62,
+    "e": 26.88
+   },
+   {
+    "w": "ruas",
+    "s": 26.88,
+    "e": 27.12
+   },
+   {
+    "w": "tulang",
+    "s": 27.12,
+    "e": 27.4
+   },
+   {
+    "w": "leher",
+    "s": 27.4,
+    "e": 27.74
+   },
+   {
+    "w": "yang",
+    "s": 27.74,
+    "e": 28.02
+   },
+   {
+    "w": "super",
+    "s": 28.02,
+    "e": 28.36
+   },
+   {
+    "w": "lentur.",
+    "s": 28.36,
+    "e": 29.06
+   }
+  ]
+ },
+ {
+  "start": 29.06,
+  "end": 32.44,
+  "text": "Bukan cuma itu saja, mereka juga punya kantong khusus",
+  "words": [
+   {
+    "w": "Bukan",
+    "s": 29.06,
+    "e": 29.56
+   },
+   {
+    "w": "cuma",
+    "s": 29.56,
+    "e": 29.8
+   },
+   {
+    "w": "itu",
+    "s": 29.8,
+    "e": 30.02
+   },
+   {
+    "w": "saja,",
+    "s": 30.02,
+    "e": 30.38
+   },
+   {
+    "w": "mereka",
+    "s": 30.8,
+    "e": 31.04
+   },
+   {
+    "w": "juga",
+    "s": 31.04,
+    "e": 31.32
+   },
+   {
+    "w": "punya",
+    "s": 31.32,
+    "e": 31.56
+   },
+   {
+    "w": "kantong",
+    "s": 31.56,
+    "e": 31.94
+   },
+   {
+    "w": "khusus",
+    "s": 31.94,
+    "e": 32.44
+   }
+  ]
+ },
+ {
+  "start": 32.44,
+  "end": 37.6,
+  "text": "yang berfungsi sebagai pelindung aliran darah ke otak saat kepalanya berputar hampir penuh.",
+  "words": [
+   {
+    "w": "yang",
+    "s": 32.44,
+    "e": 32.78
+   },
+   {
+    "w": "berfungsi",
+    "s": 32.78,
+    "e": 33.32
+   },
+   {
+    "w": "sebagai",
+    "s": 33.32,
+    "e": 33.62
+   },
+   {
+    "w": "pelindung",
+    "s": 33.62,
+    "e": 34.02
+   },
+   {
+    "w": "aliran",
+    "s": 34.02,
+    "e": 34.42
+   },
+   {
+    "w": "darah",
+    "s": 34.42,
+    "e": 34.7
+   },
+   {
+    "w": "ke",
+    "s": 34.7,
+    "e": 34.86
+   },
+   {
+    "w": "otak",
+    "s": 34.86,
+    "e": 35.38
+   },
+   {
+    "w": "saat",
+    "s": 35.38,
+    "e": 35.68
+   },
+   {
+    "w": "kepalanya",
+    "s": 35.68,
+    "e": 36.16
+   },
+   {
+    "w": "berputar",
+    "s": 36.16,
+    "e": 36.68
+   },
+   {
+    "w": "hampir",
+    "s": 36.68,
+    "e": 37.0
+   },
+   {
+    "w": "penuh.",
+    "s": 37.0,
+    "e": 37.6
+   }
+  ]
+ },
+ {
+  "start": 38.0,
+  "end": 40.7,
+  "text": "Jadi, pas mereka mutusin buat ngelihat sekitar,",
+  "words": [
+   {
+    "w": "Jadi,",
+    "s": 38.0,
+    "e": 38.3
+   },
+   {
+    "w": "pas",
+    "s": 38.58,
+    "e": 38.74
+   },
+   {
+    "w": "mereka",
+    "s": 38.74,
+    "e": 39.06
+   },
+   {
+    "w": "mutusin",
+    "s": 39.06,
+    "e": 39.58
+   },
+   {
+    "w": "buat",
+    "s": 39.58,
+    "e": 39.78
+   },
+   {
+    "w": "ngelihat",
+    "s": 39.78,
+    "e": 40.12
+   },
+   {
+    "w": "sekitar,",
+    "s": 40.12,
+    "e": 40.7
+   }
+  ]
+ },
+ {
+  "start": 41.02,
+  "end": 43.62,
+  "text": "aliran darah ke otak tidak bakal terhambat sama sekali.",
+  "words": [
+   {
+    "w": "aliran",
+    "s": 41.02,
+    "e": 41.3
+   },
+   {
+    "w": "darah",
+    "s": 41.3,
+    "e": 41.58
+   },
+   {
+    "w": "ke",
+    "s": 41.58,
+    "e": 41.76
+   },
+   {
+    "w": "otak",
+    "s": 41.76,
+    "e": 42.02
+   },
+   {
+    "w": "tidak",
+    "s": 42.02,
+    "e": 42.28
+   },
+   {
+    "w": "bakal",
+    "s": 42.28,
+    "e": 42.56
+   },
+   {
+    "w": "terhambat",
+    "s": 42.56,
+    "e": 43.02
+   },
+   {
+    "w": "sama",
+    "s": 43.02,
+    "e": 43.3
+   },
+   {
+    "w": "sekali.",
+    "s": 43.3,
+    "e": 43.62
+   }
+  ]
+ },
+ {
+  "start": 44.42,
+  "end": 48.38,
+  "text": "Kalau bisa pilih satu kemampuan hewan buat sehari aja, kamu mau kekuatan apa?",
+  "words": [
+   {
+    "w": "Kalau",
+    "s": 44.42,
+    "e": 44.62
+   },
+   {
+    "w": "bisa",
+    "s": 44.62,
+    "e": 44.9
+   },
+   {
+    "w": "pilih",
+    "s": 44.9,
+    "e": 45.24
+   },
+   {
+    "w": "satu",
+    "s": 45.24,
+    "e": 45.46
+   },
+   {
+    "w": "kemampuan",
+    "s": 45.46,
+    "e": 45.92
+   },
+   {
+    "w": "hewan",
+    "s": 45.92,
+    "e": 46.18
+   },
+   {
+    "w": "buat",
+    "s": 46.18,
+    "e": 46.42
+   },
+   {
+    "w": "sehari",
+    "s": 46.42,
+    "e": 46.76
+   },
+   {
+    "w": "aja,",
+    "s": 46.76,
+    "e": 47.06
+   },
+   {
+    "w": "kamu",
+    "s": 47.44,
+    "e": 47.56
+   },
+   {
+    "w": "mau",
+    "s": 47.56,
+    "e": 47.74
+   },
+   {
+    "w": "kekuatan",
+    "s": 47.74,
+    "e": 48.12
+   },
+   {
+    "w": "apa?",
+    "s": 48.12,
+    "e": 48.38
+   }
+  ]
+ }
+]
