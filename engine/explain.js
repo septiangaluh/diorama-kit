@@ -57,6 +57,8 @@ export function makeExplain(st, cfg) {
   const noHeat = fn => { const hid = Object.values(heats).map(h => [h.group.parent, h.group]); hid.forEach(([p, g]) => p.remove(g)); try { return fn(); } finally { hid.forEach(([p, g]) => p.add(g)); } };   // kotak pembatas tanpa overlay panas (gelombang naik melebarkan kotak)
   api.hulls = (hull = screenHull) => noHeat(() => { const R = {}; for (const d of defs) R[d.id] = hull(parts[d.id], cam, W, H); return R; });
   api.rects = () => noHeat(() => { const R = {}; if (body.group.children.length) R.body = screenRect(body.group, cam, W, H); for (const d of defs) R[d.id] = screenRect(parts[d.id], cam, W, H); return R; });
+  // pudarkan satu bagian (0..1) + garis pemandunya; panggil SETELAH onFrame (mode dynamic mengembalikan opacity tiap frame)
+  api.fade = (id, a, guide = a) => { setA(parts[id], a); parts[id].visible = a > .01; guides[id].material.opacity = .75 * guide; };
   const L = (a, b, k) => k >= 1 ? b : a + (b - a) * k;
   const fitOrbit = (b, az0, el0, mx, my) => { const c = b.getCenter(new THREE.Vector3()), dir = new THREE.Vector3(Math.sin(az0) * Math.cos(el0), Math.sin(el0), Math.cos(az0) * Math.cos(el0)), rt = new THREE.Vector3(0, 1, 0).cross(dir).normalize(), up = dir.clone().cross(rt).normalize();
     let w = 0, h = 0, dp = 0; for (const x of [b.min.x, b.max.x]) for (const y of [b.min.y, b.max.y]) for (const z of [b.min.z, b.max.z]) { const v = new THREE.Vector3(x, y, z).sub(c); w = Math.max(w, Math.abs(v.dot(rt))); h = Math.max(h, Math.abs(v.dot(up))); dp = Math.max(dp, v.dot(dir)); }
