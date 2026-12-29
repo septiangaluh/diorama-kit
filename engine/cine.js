@@ -32,8 +32,8 @@ export function cineCam({ W, H, shots, cam = null, cx = 500, cy = 830, drift = 1
 export function cineFocus(post, p, { str = 6, width = .2, haze = 0 } = {}) { post.tilt.str.value = str; post.tilt.center.value = p.focusY; post.tilt.width.value = width; post.tilt.haze.value = haze; }
 // Cek penghalang: benda di antara kamera dan subjek pada tiap waktu. skip = objek yang boleh (subjek sendiri). Hasil: [{ t, nama, jarak }] (kosong = bersih).
 export function cineBlocked(cine, root, times, skip = []) {
-  const rc = new THREE.Raycaster(), out = [], isSkip = o => { for (; o; o = o.parent) if (skip.includes(o)) return true; return false; }; root.updateMatrixWorld(true);
+  const rc = new THREE.Raycaster(), out = [], isSkip = o => { for (; o; o = o.parent) if (skip.includes(o)) return true; return false; }; const tampak = o => { for (; o; o = o.parent) if (!o.visible) return false; return true; }; root.updateMatrixWorld(true);
   for (const t of times) { const { look } = cine.pose(t), o = cine.cam.position, d = o.distanceTo(look); rc.set(o, look.clone().sub(o).normalize()); rc.near = 0; rc.far = d * .97; rc.camera = cine.cam;
-    const h = rc.intersectObject(root, true).find(x => x.object.visible && !(x.object.material && x.object.material.transparent) && !isSkip(x.object)); if (h) out.push({ t: +t.toFixed(2), nama: h.object.name || h.object.parent?.name || h.object.geometry.type, jarak: +h.distance.toFixed(2) }); }
+    const h = rc.intersectObject(root, true).find(x => tampak(x.object) && !(x.object.material && x.object.material.transparent) && !isSkip(x.object)); if (h) out.push({ t: +t.toFixed(2), nama: h.object.name || h.object.parent?.name || h.object.geometry.type, jarak: +h.distance.toFixed(2) }); }
   return out;
 }
