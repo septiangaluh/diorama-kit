@@ -1,0 +1,932 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.04,
+  "text": "Kalian pasti mikir, semua hewan mama lia itu melahirkan anak dan punya puting susu kan?",
+  "words": [
+   {
+    "w": "Kalian",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": "pasti",
+    "s": 0.66,
+    "e": 0.94
+   },
+   {
+    "w": "mikir,",
+    "s": 0.94,
+    "e": 1.5
+   },
+   {
+    "w": "semua",
+    "s": 1.72,
+    "e": 1.88
+   },
+   {
+    "w": "hewan",
+    "s": 1.88,
+    "e": 2.16
+   },
+   {
+    "w": "mama",
+    "s": 2.16,
+    "e": 2.44
+   },
+   {
+    "w": "lia",
+    "s": 2.44,
+    "e": 2.7
+   },
+   {
+    "w": "itu",
+    "s": 2.7,
+    "e": 2.96
+   },
+   {
+    "w": "melahirkan",
+    "s": 2.96,
+    "e": 3.5
+   },
+   {
+    "w": "anak",
+    "s": 3.5,
+    "e": 3.64
+   },
+   {
+    "w": "dan",
+    "s": 3.64,
+    "e": 3.86
+   },
+   {
+    "w": "punya",
+    "s": 3.86,
+    "e": 4.06
+   },
+   {
+    "w": "puting",
+    "s": 4.06,
+    "e": 4.36
+   },
+   {
+    "w": "susu",
+    "s": 4.36,
+    "e": 4.78
+   },
+   {
+    "w": "kan?",
+    "s": 4.78,
+    "e": 5.04
+   }
+  ]
+ },
+ {
+  "start": 5.62,
+  "end": 8.9,
+  "text": "Ternyata ada satu hewan yang merusak semua hukum biologi.",
+  "words": [
+   {
+    "w": "Ternyata",
+    "s": 5.62,
+    "e": 6.14
+   },
+   {
+    "w": "ada",
+    "s": 6.14,
+    "e": 6.38
+   },
+   {
+    "w": "satu",
+    "s": 6.38,
+    "e": 6.64
+   },
+   {
+    "w": "hewan",
+    "s": 6.64,
+    "e": 6.96
+   },
+   {
+    "w": "yang",
+    "s": 6.96,
+    "e": 7.12
+   },
+   {
+    "w": "merusak",
+    "s": 7.12,
+    "e": 7.48
+   },
+   {
+    "w": "semua",
+    "s": 7.48,
+    "e": 7.7
+   },
+   {
+    "w": "hukum",
+    "s": 7.7,
+    "e": 7.98
+   },
+   {
+    "w": "biologi.",
+    "s": 7.98,
+    "e": 8.9
+   }
+  ]
+ },
+ {
+  "start": 9.0,
+  "end": 10.08,
+  "text": "Namanya platipus.",
+  "words": [
+   {
+    "w": "Namanya",
+    "s": 9.0,
+    "e": 9.36
+   },
+   {
+    "w": "platipus.",
+    "s": 9.36,
+    "e": 10.08
+   }
+  ]
+ },
+ {
+  "start": 10.34,
+  "end": 14.48,
+  "text": "Hewan asal Australia yang bikin para ilmuwan jaman dulu ngira ini adalah hewan palsu",
+  "words": [
+   {
+    "w": "Hewan",
+    "s": 10.34,
+    "e": 10.6
+   },
+   {
+    "w": "asal",
+    "s": 10.6,
+    "e": 10.86
+   },
+   {
+    "w": "Australia",
+    "s": 10.86,
+    "e": 11.34
+   },
+   {
+    "w": "yang",
+    "s": 11.34,
+    "e": 11.56
+   },
+   {
+    "w": "bikin",
+    "s": 11.56,
+    "e": 11.82
+   },
+   {
+    "w": "para",
+    "s": 11.82,
+    "e": 12.06
+   },
+   {
+    "w": "ilmuwan",
+    "s": 12.06,
+    "e": 12.42
+   },
+   {
+    "w": "jaman",
+    "s": 12.42,
+    "e": 12.7
+   },
+   {
+    "w": "dulu",
+    "s": 12.7,
+    "e": 12.94
+   },
+   {
+    "w": "ngira",
+    "s": 12.94,
+    "e": 13.24
+   },
+   {
+    "w": "ini",
+    "s": 13.24,
+    "e": 13.58
+   },
+   {
+    "w": "adalah",
+    "s": 13.58,
+    "e": 13.78
+   },
+   {
+    "w": "hewan",
+    "s": 13.78,
+    "e": 14.04
+   },
+   {
+    "w": "palsu",
+    "s": 14.04,
+    "e": 14.48
+   }
+  ]
+ },
+ {
+  "start": 14.48,
+  "end": 17.18,
+  "text": "yang dijahit dari berbagai bagian binatang berbeda.",
+  "words": [
+   {
+    "w": "yang",
+    "s": 14.48,
+    "e": 14.6
+   },
+   {
+    "w": "dijahit",
+    "s": 14.6,
+    "e": 14.98
+   },
+   {
+    "w": "dari",
+    "s": 14.98,
+    "e": 15.16
+   },
+   {
+    "w": "berbagai",
+    "s": 15.16,
+    "e": 15.52
+   },
+   {
+    "w": "bagian",
+    "s": 15.52,
+    "e": 15.82
+   },
+   {
+    "w": "binatang",
+    "s": 15.82,
+    "e": 16.14
+   },
+   {
+    "w": "berbeda.",
+    "s": 16.14,
+    "e": 17.18
+   }
+  ]
+ },
+ {
+  "start": 17.38,
+  "end": 21.68,
+  "text": "Bayangin aja, hewan ini punya paruh mirip bebek tapi badannya berbulu mirip berang-berang",
+  "words": [
+   {
+    "w": "Bayangin",
+    "s": 17.38,
+    "e": 17.78
+   },
+   {
+    "w": "aja,",
+    "s": 17.78,
+    "e": 18.04
+   },
+   {
+    "w": "hewan",
+    "s": 18.32,
+    "e": 18.58
+   },
+   {
+    "w": "ini",
+    "s": 18.58,
+    "e": 18.8
+   },
+   {
+    "w": "punya",
+    "s": 18.8,
+    "e": 19.02
+   },
+   {
+    "w": "paruh",
+    "s": 19.02,
+    "e": 19.28
+   },
+   {
+    "w": "mirip",
+    "s": 19.28,
+    "e": 19.54
+   },
+   {
+    "w": "bebek",
+    "s": 19.54,
+    "e": 19.88
+   },
+   {
+    "w": "tapi",
+    "s": 19.88,
+    "e": 20.14
+   },
+   {
+    "w": "badannya",
+    "s": 20.14,
+    "e": 20.52
+   },
+   {
+    "w": "berbulu",
+    "s": 20.52,
+    "e": 20.9
+   },
+   {
+    "w": "mirip",
+    "s": 20.9,
+    "e": 21.16
+   },
+   {
+    "w": "berang",
+    "s": 21.16,
+    "e": 21.4
+   },
+   {
+    "w": "-berang",
+    "s": 21.4,
+    "e": 21.68
+   }
+  ]
+ },
+ {
+  "start": 21.68,
+  "end": 23.68,
+  "text": "dan punya ekor seperti berang-berang.",
+  "words": [
+   {
+    "w": "dan",
+    "s": 21.68,
+    "e": 21.88
+   },
+   {
+    "w": "punya",
+    "s": 21.88,
+    "e": 22.1
+   },
+   {
+    "w": "ekor",
+    "s": 22.1,
+    "e": 22.38
+   },
+   {
+    "w": "seperti",
+    "s": 22.38,
+    "e": 22.68
+   },
+   {
+    "w": "berang",
+    "s": 22.68,
+    "e": 22.94
+   },
+   {
+    "w": "-berang.",
+    "s": 22.94,
+    "e": 23.68
+   }
+  ]
+ },
+ {
+  "start": 23.88,
+  "end": 28.68,
+  "text": "Nggak cuma itu, platipus adalah mama lia tapi mereka bertelur, alih-alih melahirkan anak.",
+  "words": [
+   {
+    "w": "Nggak",
+    "s": 23.88,
+    "e": 24.04
+   },
+   {
+    "w": "cuma",
+    "s": 24.04,
+    "e": 24.28
+   },
+   {
+    "w": "itu,",
+    "s": 24.28,
+    "e": 24.64
+   },
+   {
+    "w": "platipus",
+    "s": 24.84,
+    "e": 25.32
+   },
+   {
+    "w": "adalah",
+    "s": 25.32,
+    "e": 25.56
+   },
+   {
+    "w": "mama",
+    "s": 25.56,
+    "e": 25.82
+   },
+   {
+    "w": "lia",
+    "s": 25.82,
+    "e": 26.14
+   },
+   {
+    "w": "tapi",
+    "s": 26.14,
+    "e": 26.36
+   },
+   {
+    "w": "mereka",
+    "s": 26.36,
+    "e": 26.66
+   },
+   {
+    "w": "bertelur,",
+    "s": 26.66,
+    "e": 27.24
+   },
+   {
+    "w": "alih",
+    "s": 27.54,
+    "e": 27.74
+   },
+   {
+    "w": "-alih",
+    "s": 27.74,
+    "e": 27.86
+   },
+   {
+    "w": "melahirkan",
+    "s": 27.86,
+    "e": 28.4
+   },
+   {
+    "w": "anak.",
+    "s": 28.4,
+    "e": 28.68
+   }
+  ]
+ },
+ {
+  "start": 28.68,
+  "end": 33.52,
+  "text": "Pas telurnya menetas, bayinya minum susu, tapi induknya nggak punya puting susu,",
+  "words": [
+   {
+    "w": "Pas",
+    "s": 28.68,
+    "e": 29.3
+   },
+   {
+    "w": "telurnya",
+    "s": 29.3,
+    "e": 29.7
+   },
+   {
+    "w": "menetas,",
+    "s": 29.7,
+    "e": 30.18
+   },
+   {
+    "w": "bayinya",
+    "s": 30.38,
+    "e": 30.6
+   },
+   {
+    "w": "minum",
+    "s": 30.6,
+    "e": 30.84
+   },
+   {
+    "w": "susu,",
+    "s": 30.84,
+    "e": 31.42
+   },
+   {
+    "w": "tapi",
+    "s": 31.64,
+    "e": 31.92
+   },
+   {
+    "w": "induknya",
+    "s": 31.92,
+    "e": 32.34
+   },
+   {
+    "w": "nggak",
+    "s": 32.34,
+    "e": 32.46
+   },
+   {
+    "w": "punya",
+    "s": 32.46,
+    "e": 32.66
+   },
+   {
+    "w": "puting",
+    "s": 32.66,
+    "e": 32.9
+   },
+   {
+    "w": "susu,",
+    "s": 32.9,
+    "e": 33.52
+   }
+  ]
+ },
+ {
+  "start": 33.7,
+  "end": 38.52,
+  "text": "jadi air susunya keluar lewat pori-pori kulit kayak keringat dan dijilat langsung dari perut ibunya.",
+  "words": [
+   {
+    "w": "jadi",
+    "s": 33.7,
+    "e": 33.96
+   },
+   {
+    "w": "air",
+    "s": 33.96,
+    "e": 34.2
+   },
+   {
+    "w": "susunya",
+    "s": 34.2,
+    "e": 34.52
+   },
+   {
+    "w": "keluar",
+    "s": 34.52,
+    "e": 34.86
+   },
+   {
+    "w": "lewat",
+    "s": 34.86,
+    "e": 35.12
+   },
+   {
+    "w": "pori",
+    "s": 35.12,
+    "e": 35.36
+   },
+   {
+    "w": "-pori",
+    "s": 35.36,
+    "e": 35.56
+   },
+   {
+    "w": "kulit",
+    "s": 35.56,
+    "e": 35.84
+   },
+   {
+    "w": "kayak",
+    "s": 35.84,
+    "e": 36.06
+   },
+   {
+    "w": "keringat",
+    "s": 36.06,
+    "e": 36.64
+   },
+   {
+    "w": "dan",
+    "s": 36.64,
+    "e": 37.0
+   },
+   {
+    "w": "dijilat",
+    "s": 37.0,
+    "e": 37.34
+   },
+   {
+    "w": "langsung",
+    "s": 37.34,
+    "e": 37.66
+   },
+   {
+    "w": "dari",
+    "s": 37.66,
+    "e": 37.86
+   },
+   {
+    "w": "perut",
+    "s": 37.86,
+    "e": 38.06
+   },
+   {
+    "w": "ibunya.",
+    "s": 38.06,
+    "e": 38.52
+   }
+  ]
+ },
+ {
+  "start": 39.2,
+  "end": 44.94,
+  "text": "Lebih gila lagi, platipus jantan punya taji beracun di kaki belakangnya yang bisa bikin sakit luar biasa.",
+  "words": [
+   {
+    "w": "Lebih",
+    "s": 39.2,
+    "e": 39.46
+   },
+   {
+    "w": "gila",
+    "s": 39.46,
+    "e": 39.64
+   },
+   {
+    "w": "lagi,",
+    "s": 39.64,
+    "e": 40.02
+   },
+   {
+    "w": "platipus",
+    "s": 40.28,
+    "e": 40.64
+   },
+   {
+    "w": "jantan",
+    "s": 40.64,
+    "e": 40.98
+   },
+   {
+    "w": "punya",
+    "s": 40.98,
+    "e": 41.2
+   },
+   {
+    "w": "taji",
+    "s": 41.2,
+    "e": 41.44
+   },
+   {
+    "w": "beracun",
+    "s": 41.44,
+    "e": 41.8
+   },
+   {
+    "w": "di",
+    "s": 41.8,
+    "e": 41.96
+   },
+   {
+    "w": "kaki",
+    "s": 41.96,
+    "e": 42.14
+   },
+   {
+    "w": "belakangnya",
+    "s": 42.14,
+    "e": 42.7
+   },
+   {
+    "w": "yang",
+    "s": 42.7,
+    "e": 43.06
+   },
+   {
+    "w": "bisa",
+    "s": 43.06,
+    "e": 43.32
+   },
+   {
+    "w": "bikin",
+    "s": 43.32,
+    "e": 43.58
+   },
+   {
+    "w": "sakit",
+    "s": 43.58,
+    "e": 43.82
+   },
+   {
+    "w": "luar",
+    "s": 43.82,
+    "e": 44.08
+   },
+   {
+    "w": "biasa.",
+    "s": 44.08,
+    "e": 44.94
+   }
+  ]
+ },
+ {
+  "start": 45.18,
+  "end": 49.28,
+  "text": "Hewan ini benar-benar gabungan berbagai hewan yang disatukan secara acak, tanpa logika.",
+  "words": [
+   {
+    "w": "Hewan",
+    "s": 45.18,
+    "e": 45.42
+   },
+   {
+    "w": "ini",
+    "s": 45.42,
+    "e": 45.64
+   },
+   {
+    "w": "benar",
+    "s": 45.64,
+    "e": 45.88
+   },
+   {
+    "w": "-benar",
+    "s": 45.88,
+    "e": 46.08
+   },
+   {
+    "w": "gabungan",
+    "s": 46.08,
+    "e": 46.48
+   },
+   {
+    "w": "berbagai",
+    "s": 46.48,
+    "e": 46.8
+   },
+   {
+    "w": "hewan",
+    "s": 46.8,
+    "e": 47.14
+   },
+   {
+    "w": "yang",
+    "s": 47.14,
+    "e": 47.28
+   },
+   {
+    "w": "disatukan",
+    "s": 47.28,
+    "e": 47.68
+   },
+   {
+    "w": "secara",
+    "s": 47.68,
+    "e": 48.0
+   },
+   {
+    "w": "acak,",
+    "s": 48.0,
+    "e": 48.28
+   },
+   {
+    "w": "tanpa",
+    "s": 48.4,
+    "e": 48.62
+   },
+   {
+    "w": "logika.",
+    "s": 48.62,
+    "e": 49.28
+   }
+  ]
+ },
+ {
+  "start": 49.56,
+  "end": 52.6,
+  "text": "Makanya, wujud dan kebiasaan mereka benar-benar di luar nalar kita.",
+  "words": [
+   {
+    "w": "Makanya,",
+    "s": 49.56,
+    "e": 49.98
+   },
+   {
+    "w": "wujud",
+    "s": 50.16,
+    "e": 50.36
+   },
+   {
+    "w": "dan",
+    "s": 50.36,
+    "e": 50.5
+   },
+   {
+    "w": "kebiasaan",
+    "s": 50.5,
+    "e": 50.96
+   },
+   {
+    "w": "mereka",
+    "s": 50.96,
+    "e": 51.24
+   },
+   {
+    "w": "benar",
+    "s": 51.24,
+    "e": 51.52
+   },
+   {
+    "w": "-benar",
+    "s": 51.52,
+    "e": 51.74
+   },
+   {
+    "w": "di",
+    "s": 51.74,
+    "e": 51.88
+   },
+   {
+    "w": "luar",
+    "s": 51.88,
+    "e": 52.04
+   },
+   {
+    "w": "nalar",
+    "s": 52.04,
+    "e": 52.24
+   },
+   {
+    "w": "kita.",
+    "s": 52.24,
+    "e": 52.6
+   }
+  ]
+ },
+ {
+  "start": 53.16,
+  "end": 55.82,
+  "text": "Coba tebak, hewan aneh mana yang bentuknya paling di luar nalar?",
+  "words": [
+   {
+    "w": "Coba",
+    "s": 53.16,
+    "e": 53.38
+   },
+   {
+    "w": "tebak,",
+    "s": 53.38,
+    "e": 53.74
+   },
+   {
+    "w": "hewan",
+    "s": 53.96,
+    "e": 54.16
+   },
+   {
+    "w": "aneh",
+    "s": 54.16,
+    "e": 54.38
+   },
+   {
+    "w": "mana",
+    "s": 54.38,
+    "e": 54.58
+   },
+   {
+    "w": "yang",
+    "s": 54.58,
+    "e": 54.74
+   },
+   {
+    "w": "bentuknya",
+    "s": 54.74,
+    "e": 55.04
+   },
+   {
+    "w": "paling",
+    "s": 55.04,
+    "e": 55.2
+   },
+   {
+    "w": "di",
+    "s": 55.2,
+    "e": 55.38
+   },
+   {
+    "w": "luar",
+    "s": 55.38,
+    "e": 55.5
+   },
+   {
+    "w": "nalar?",
+    "s": 55.5,
+    "e": 55.82
+   }
+  ]
+ },
+ {
+  "start": 56.14,
+  "end": 56.84,
+  "text": "Komen di bawah ya.",
+  "words": [
+   {
+    "w": "Komen",
+    "s": 56.14,
+    "e": 56.32
+   },
+   {
+    "w": "di",
+    "s": 56.32,
+    "e": 56.48
+   },
+   {
+    "w": "bawah",
+    "s": 56.48,
+    "e": 56.72
+   },
+   {
+    "w": "ya.",
+    "s": 56.72,
+    "e": 56.84
+   }
+  ]
+ }
+]
